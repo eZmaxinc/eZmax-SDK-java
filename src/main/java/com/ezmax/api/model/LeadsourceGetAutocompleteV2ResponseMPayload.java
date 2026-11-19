@@ -54,7 +54,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class LeadsourceGetAutocompleteV2ResponseMPayload {
   public static final String SERIALIZED_NAME_A_OBJ_LEADSOURCE = "a_objLeadsource";
   @SerializedName(SERIALIZED_NAME_A_OBJ_LEADSOURCE)

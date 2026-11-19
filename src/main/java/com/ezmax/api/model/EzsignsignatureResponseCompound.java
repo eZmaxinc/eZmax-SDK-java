@@ -15,6 +15,7 @@ package com.ezmax.api.model;
 
 import java.util.Objects;
 import com.ezmax.api.model.CustomContactNameResponse;
+import com.ezmax.api.model.CustomCreditcardmerchantResponse;
 import com.ezmax.api.model.CustomCreditcardtransactionResponse;
 import com.ezmax.api.model.CustomTimezoneWithCodeResponse;
 import com.ezmax.api.model.EnumTextvalidation;
@@ -68,7 +69,6 @@ import eZmaxAPI.JSON;
  * An Ezsignsignature Object and children to create a complete structure
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
-
 
 public class EzsignsignatureResponseCompound {
   public static final String SERIALIZED_NAME_PKI_EZSIGNSIGNATURE_I_D = "pkiEzsignsignatureID";
@@ -330,6 +330,11 @@ public class EzsignsignatureResponseCompound {
   @SerializedName(SERIALIZED_NAME_A_OBJ_EZSIGNSIGNATUREPAYMENTDETAIL)
   @javax.annotation.Nullable
   private List<EzsignsignaturepaymentdetailResponseCompound> aObjEzsignsignaturepaymentdetail = new ArrayList<>();
+
+  public static final String SERIALIZED_NAME_OBJ_CREDITCARDMERCHANT = "objCreditcardmerchant";
+  @SerializedName(SERIALIZED_NAME_OBJ_CREDITCARDMERCHANT)
+  @javax.annotation.Nullable
+  private CustomCreditcardmerchantResponse objCreditcardmerchant;
 
   public EzsignsignatureResponseCompound() {
   }
@@ -1362,6 +1367,25 @@ public class EzsignsignatureResponseCompound {
   }
 
 
+  public EzsignsignatureResponseCompound objCreditcardmerchant(@javax.annotation.Nullable CustomCreditcardmerchantResponse objCreditcardmerchant) {
+    this.objCreditcardmerchant = objCreditcardmerchant;
+    return this;
+  }
+
+  /**
+   * Get objCreditcardmerchant
+   * @return objCreditcardmerchant
+   */
+  @javax.annotation.Nullable
+  public CustomCreditcardmerchantResponse getObjCreditcardmerchant() {
+    return objCreditcardmerchant;
+  }
+
+  public void setObjCreditcardmerchant(@javax.annotation.Nullable CustomCreditcardmerchantResponse objCreditcardmerchant) {
+    this.objCreditcardmerchant = objCreditcardmerchant;
+  }
+
+
 
   @Override
   public boolean equals(Object o) {
@@ -1423,12 +1447,13 @@ public class EzsignsignatureResponseCompound {
         Objects.equals(this.objCreditcardtransaction, ezsignsignatureResponseCompound.objCreditcardtransaction) &&
         Objects.equals(this.aObjEzsignelementdependency, ezsignsignatureResponseCompound.aObjEzsignelementdependency) &&
         Objects.equals(this.objTimezone, ezsignsignatureResponseCompound.objTimezone) &&
-        Objects.equals(this.aObjEzsignsignaturepaymentdetail, ezsignsignatureResponseCompound.aObjEzsignsignaturepaymentdetail);
+        Objects.equals(this.aObjEzsignsignaturepaymentdetail, ezsignsignatureResponseCompound.aObjEzsignsignaturepaymentdetail) &&
+        Objects.equals(this.objCreditcardmerchant, ezsignsignatureResponseCompound.objCreditcardmerchant);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(pkiEzsignsignatureID, fkiEzsigndocumentID, fkiEzsignfoldersignerassociationID, fkiEzsignsigningreasonID, fkiFontID, fkiPaymentgatewayID, sCurrencyDescriptionX, dEzsignsignatureCreditcardamount, sEzsignsignatureCreditcardamountdescription, bEzsignsignatureCreditcardcustomamount, sEzsignsigningreasonDescriptionX, iEzsignpagePagenumber, iEzsignsignatureX, iEzsignsignatureY, iEzsignsignatureHeight, iEzsignsignatureWidth, iEzsignsignatureStep, iEzsignsignatureStepadjusted, eEzsignsignatureType, eEzsignsignatureSignaturepad, eEzsignsignatureSignaturepadrequired, tEzsignsignatureTooltip, eEzsignsignatureTooltipposition, eEzsignsignatureFont, iEzsignsignatureValidationstep, sEzsignsignatureAttachmentdescription, eEzsignsignatureAttachmentnamesource, eEzsignsignatureConsultationtrigger, bEzsignsignatureHandwritten, bEzsignsignatureReason, bEzsignsignatureRequired, fkiEzsignfoldersignerassociationIDValidation, dtEzsignsignatureDate, iEzsignsignatureattachmentCount, sEzsignsignatureDescription, iEzsignsignatureMaxlength, eEzsignsignatureTextvalidation, sEzsignsignatureTextvalidationcustommessage, eEzsignsignatureDependencyrequirement, sEzsignsignatureDefaultvalue, sEzsignsignatureRegexp, objContactName, objContactNameDelegation, objSignature, dtEzsignsignatureDateInFolderTimezone, sEzsignsignergroupDescriptionX, bEzsignsignatureCustomdate, aObjEzsignsignaturecustomdate, objCreditcardtransaction, aObjEzsignelementdependency, objTimezone, aObjEzsignsignaturepaymentdetail);
+    return Objects.hash(pkiEzsignsignatureID, fkiEzsigndocumentID, fkiEzsignfoldersignerassociationID, fkiEzsignsigningreasonID, fkiFontID, fkiPaymentgatewayID, sCurrencyDescriptionX, dEzsignsignatureCreditcardamount, sEzsignsignatureCreditcardamountdescription, bEzsignsignatureCreditcardcustomamount, sEzsignsigningreasonDescriptionX, iEzsignpagePagenumber, iEzsignsignatureX, iEzsignsignatureY, iEzsignsignatureHeight, iEzsignsignatureWidth, iEzsignsignatureStep, iEzsignsignatureStepadjusted, eEzsignsignatureType, eEzsignsignatureSignaturepad, eEzsignsignatureSignaturepadrequired, tEzsignsignatureTooltip, eEzsignsignatureTooltipposition, eEzsignsignatureFont, iEzsignsignatureValidationstep, sEzsignsignatureAttachmentdescription, eEzsignsignatureAttachmentnamesource, eEzsignsignatureConsultationtrigger, bEzsignsignatureHandwritten, bEzsignsignatureReason, bEzsignsignatureRequired, fkiEzsignfoldersignerassociationIDValidation, dtEzsignsignatureDate, iEzsignsignatureattachmentCount, sEzsignsignatureDescription, iEzsignsignatureMaxlength, eEzsignsignatureTextvalidation, sEzsignsignatureTextvalidationcustommessage, eEzsignsignatureDependencyrequirement, sEzsignsignatureDefaultvalue, sEzsignsignatureRegexp, objContactName, objContactNameDelegation, objSignature, dtEzsignsignatureDateInFolderTimezone, sEzsignsignergroupDescriptionX, bEzsignsignatureCustomdate, aObjEzsignsignaturecustomdate, objCreditcardtransaction, aObjEzsignelementdependency, objTimezone, aObjEzsignsignaturepaymentdetail, objCreditcardmerchant);
   }
 
   @Override
@@ -1487,6 +1512,7 @@ public class EzsignsignatureResponseCompound {
     sb.append("    aObjEzsignelementdependency: ").append(toIndentedString(aObjEzsignelementdependency)).append("\n");
     sb.append("    objTimezone: ").append(toIndentedString(objTimezone)).append("\n");
     sb.append("    aObjEzsignsignaturepaymentdetail: ").append(toIndentedString(aObjEzsignsignaturepaymentdetail)).append("\n");
+    sb.append("    objCreditcardmerchant: ").append(toIndentedString(objCreditcardmerchant)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -1505,7 +1531,7 @@ public class EzsignsignatureResponseCompound {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("pkiEzsignsignatureID", "fkiEzsigndocumentID", "fkiEzsignfoldersignerassociationID", "fkiEzsignsigningreasonID", "fkiFontID", "fkiPaymentgatewayID", "sCurrencyDescriptionX", "dEzsignsignatureCreditcardamount", "sEzsignsignatureCreditcardamountdescription", "bEzsignsignatureCreditcardcustomamount", "sEzsignsigningreasonDescriptionX", "iEzsignpagePagenumber", "iEzsignsignatureX", "iEzsignsignatureY", "iEzsignsignatureHeight", "iEzsignsignatureWidth", "iEzsignsignatureStep", "iEzsignsignatureStepadjusted", "eEzsignsignatureType", "eEzsignsignatureSignaturepad", "eEzsignsignatureSignaturepadrequired", "tEzsignsignatureTooltip", "eEzsignsignatureTooltipposition", "eEzsignsignatureFont", "iEzsignsignatureValidationstep", "sEzsignsignatureAttachmentdescription", "eEzsignsignatureAttachmentnamesource", "eEzsignsignatureConsultationtrigger", "bEzsignsignatureHandwritten", "bEzsignsignatureReason", "bEzsignsignatureRequired", "fkiEzsignfoldersignerassociationIDValidation", "dtEzsignsignatureDate", "iEzsignsignatureattachmentCount", "sEzsignsignatureDescription", "iEzsignsignatureMaxlength", "eEzsignsignatureTextvalidation", "sEzsignsignatureTextvalidationcustommessage", "eEzsignsignatureDependencyrequirement", "sEzsignsignatureDefaultvalue", "sEzsignsignatureRegexp", "objContactName", "objContactNameDelegation", "objSignature", "dtEzsignsignatureDateInFolderTimezone", "sEzsignsignergroupDescriptionX", "bEzsignsignatureCustomdate", "a_objEzsignsignaturecustomdate", "objCreditcardtransaction", "a_objEzsignelementdependency", "objTimezone", "a_objEzsignsignaturepaymentdetail"));
+    openapiFields = new HashSet<String>(Arrays.asList("pkiEzsignsignatureID", "fkiEzsigndocumentID", "fkiEzsignfoldersignerassociationID", "fkiEzsignsigningreasonID", "fkiFontID", "fkiPaymentgatewayID", "sCurrencyDescriptionX", "dEzsignsignatureCreditcardamount", "sEzsignsignatureCreditcardamountdescription", "bEzsignsignatureCreditcardcustomamount", "sEzsignsigningreasonDescriptionX", "iEzsignpagePagenumber", "iEzsignsignatureX", "iEzsignsignatureY", "iEzsignsignatureHeight", "iEzsignsignatureWidth", "iEzsignsignatureStep", "iEzsignsignatureStepadjusted", "eEzsignsignatureType", "eEzsignsignatureSignaturepad", "eEzsignsignatureSignaturepadrequired", "tEzsignsignatureTooltip", "eEzsignsignatureTooltipposition", "eEzsignsignatureFont", "iEzsignsignatureValidationstep", "sEzsignsignatureAttachmentdescription", "eEzsignsignatureAttachmentnamesource", "eEzsignsignatureConsultationtrigger", "bEzsignsignatureHandwritten", "bEzsignsignatureReason", "bEzsignsignatureRequired", "fkiEzsignfoldersignerassociationIDValidation", "dtEzsignsignatureDate", "iEzsignsignatureattachmentCount", "sEzsignsignatureDescription", "iEzsignsignatureMaxlength", "eEzsignsignatureTextvalidation", "sEzsignsignatureTextvalidationcustommessage", "eEzsignsignatureDependencyrequirement", "sEzsignsignatureDefaultvalue", "sEzsignsignatureRegexp", "objContactName", "objContactNameDelegation", "objSignature", "dtEzsignsignatureDateInFolderTimezone", "sEzsignsignergroupDescriptionX", "bEzsignsignatureCustomdate", "a_objEzsignsignaturecustomdate", "objCreditcardtransaction", "a_objEzsignelementdependency", "objTimezone", "a_objEzsignsignaturepaymentdetail", "objCreditcardmerchant"));
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>(Arrays.asList("pkiEzsignsignatureID", "fkiEzsigndocumentID", "fkiEzsignfoldersignerassociationID", "iEzsignpagePagenumber", "iEzsignsignatureX", "iEzsignsignatureY", "iEzsignsignatureStep", "eEzsignsignatureType", "objContactName"));
@@ -1671,6 +1697,10 @@ public class EzsignsignatureResponseCompound {
             EzsignsignaturepaymentdetailResponseCompound.validateJsonElement(jsonArrayaObjEzsignsignaturepaymentdetail.get(i));
           };
         }
+      }
+      // validate the optional field `objCreditcardmerchant`
+      if (jsonObj.get("objCreditcardmerchant") != null && !jsonObj.get("objCreditcardmerchant").isJsonNull()) {
+        CustomCreditcardmerchantResponse.validateJsonElement(jsonObj.get("objCreditcardmerchant"));
       }
   }
 

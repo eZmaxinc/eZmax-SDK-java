@@ -52,7 +52,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class CustomCreditcardRequest {
   public static final String SERIALIZED_NAME_FKS_CREDITCARDTOKEN_I_D = "fksCreditcardtokenID";
   @SerializedName(SERIALIZED_NAME_FKS_CREDITCARDTOKEN_I_D)

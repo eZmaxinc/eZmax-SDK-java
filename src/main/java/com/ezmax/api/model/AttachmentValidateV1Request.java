@@ -54,7 +54,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class AttachmentValidateV1Request {
   public static final String SERIALIZED_NAME_FKI_ATTACHMENTREJECTREASON_I_D = "fkiAttachmentrejectreasonID";
   @SerializedName(SERIALIZED_NAME_FKI_ATTACHMENTREJECTREASON_I_D)

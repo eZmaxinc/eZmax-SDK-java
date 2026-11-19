@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class EzsignfoldersignerassociationCreateEmbeddedUrlV1ResponseMPayload {
   public static final String SERIALIZED_NAME_S_EMBEDDED_URL = "sEmbeddedUrl";
   @SerializedName(SERIALIZED_NAME_S_EMBEDDED_URL)

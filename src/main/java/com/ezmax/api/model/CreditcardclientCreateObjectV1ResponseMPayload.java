@@ -53,7 +53,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class CreditcardclientCreateObjectV1ResponseMPayload {
   public static final String SERIALIZED_NAME_A_PKI_CREDITCARDCLIENT_I_D = "a_pkiCreditcardclientID";
   @SerializedName(SERIALIZED_NAME_A_PKI_CREDITCARDCLIENT_I_D)

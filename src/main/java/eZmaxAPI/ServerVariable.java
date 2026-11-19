@@ -20,7 +20,6 @@ import java.util.HashSet;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class ServerVariable {
     public String description;
     public String defaultValue;

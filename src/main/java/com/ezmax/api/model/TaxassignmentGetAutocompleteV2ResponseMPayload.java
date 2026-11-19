@@ -54,7 +54,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class TaxassignmentGetAutocompleteV2ResponseMPayload {
   public static final String SERIALIZED_NAME_A_OBJ_TAXASSIGNMENT = "a_objTaxassignment";
   @SerializedName(SERIALIZED_NAME_A_OBJ_TAXASSIGNMENT)

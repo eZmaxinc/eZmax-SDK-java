@@ -22,7 +22,6 @@ import java.util.List;
 
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class ApiKeyAuth implements Authentication {
   private final String location;
   private final String paramName;

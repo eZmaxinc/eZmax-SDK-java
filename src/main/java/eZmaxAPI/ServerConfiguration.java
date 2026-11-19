@@ -20,7 +20,6 @@ import java.util.Map;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class ServerConfiguration {
     public String URL;
     public String description;

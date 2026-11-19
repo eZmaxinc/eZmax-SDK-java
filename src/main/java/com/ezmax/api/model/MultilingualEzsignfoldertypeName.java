@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class MultilingualEzsignfoldertypeName {
   public static final String SERIALIZED_NAME_S_EZSIGNFOLDERTYPE_NAME1 = "sEzsignfoldertypeName1";
   @SerializedName(SERIALIZED_NAME_S_EZSIGNFOLDERTYPE_NAME1)

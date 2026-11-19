@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class MultilingualEzmaxpartnerPhoneE164 {
   public static final String SERIALIZED_NAME_S_EZMAXPARTNER_PHONE_E1641 = "sEzmaxpartnerPhoneE1641";
   @SerializedName(SERIALIZED_NAME_S_EZMAXPARTNER_PHONE_E1641)

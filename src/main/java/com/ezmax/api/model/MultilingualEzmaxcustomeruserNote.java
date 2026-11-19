@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class MultilingualEzmaxcustomeruserNote {
   public static final String SERIALIZED_NAME_T_EZMAXCUSTOMERUSER_NOTE1 = "tEzmaxcustomeruserNote1";
   @SerializedName(SERIALIZED_NAME_T_EZMAXCUSTOMERUSER_NOTE1)

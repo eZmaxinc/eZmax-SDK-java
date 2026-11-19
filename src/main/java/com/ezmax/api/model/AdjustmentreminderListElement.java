@@ -52,7 +52,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class AdjustmentreminderListElement {
   public static final String SERIALIZED_NAME_PKI_ADJUSTMENTREMINDER_I_D = "pkiAdjustmentreminderID";
   @SerializedName(SERIALIZED_NAME_PKI_ADJUSTMENTREMINDER_I_D)

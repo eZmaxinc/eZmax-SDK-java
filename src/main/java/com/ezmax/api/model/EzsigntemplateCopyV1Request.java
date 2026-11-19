@@ -53,7 +53,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class EzsigntemplateCopyV1Request {
   public static final String SERIALIZED_NAME_A_FKI_EZSIGNFOLDERTYPE_I_D = "a_fkiEzsignfoldertypeID";
   @SerializedName(SERIALIZED_NAME_A_FKI_EZSIGNFOLDERTYPE_I_D)

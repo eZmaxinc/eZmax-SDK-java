@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class ContacttitleAutocompleteElementResponse {
   public static final String SERIALIZED_NAME_PKI_CONTACTTITLE_I_D = "pkiContacttitleID";
   @SerializedName(SERIALIZED_NAME_PKI_CONTACTTITLE_I_D)

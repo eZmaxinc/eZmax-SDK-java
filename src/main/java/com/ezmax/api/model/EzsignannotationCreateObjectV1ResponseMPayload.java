@@ -53,7 +53,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class EzsignannotationCreateObjectV1ResponseMPayload {
   public static final String SERIALIZED_NAME_A_PKI_EZSIGNANNOTATION_I_D = "a_pkiEzsignannotationID";
   @SerializedName(SERIALIZED_NAME_A_PKI_EZSIGNANNOTATION_I_D)

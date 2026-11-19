@@ -54,7 +54,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class ContacttitleGetAutocompleteV2ResponseMPayload {
   public static final String SERIALIZED_NAME_A_OBJ_CONTACTTITLE = "a_objContacttitle";
   @SerializedName(SERIALIZED_NAME_A_OBJ_CONTACTTITLE)

@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class MultilingualSubnetDescription {
   public static final String SERIALIZED_NAME_S_SUBNET_DESCRIPTION1 = "sSubnetDescription1";
   @SerializedName(SERIALIZED_NAME_S_SUBNET_DESCRIPTION1)

@@ -52,7 +52,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class EzsigntemplateglobalGetObjectV2ResponseMPayload {
   public static final String SERIALIZED_NAME_OBJ_EZSIGNTEMPLATEGLOBAL = "objEzsigntemplateglobal";
   @SerializedName(SERIALIZED_NAME_OBJ_EZSIGNTEMPLATEGLOBAL)

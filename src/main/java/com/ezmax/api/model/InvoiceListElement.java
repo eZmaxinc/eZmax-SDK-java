@@ -52,7 +52,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class InvoiceListElement {
   public static final String SERIALIZED_NAME_PKI_INVOICE_I_D = "pkiInvoiceID";
   @SerializedName(SERIALIZED_NAME_PKI_INVOICE_I_D)

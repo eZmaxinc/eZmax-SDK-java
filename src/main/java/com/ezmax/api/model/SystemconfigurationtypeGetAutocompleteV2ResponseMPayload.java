@@ -54,7 +54,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class SystemconfigurationtypeGetAutocompleteV2ResponseMPayload {
   public static final String SERIALIZED_NAME_A_OBJ_SYSTEMCONFIGURATIONTYPE = "a_objSystemconfigurationtype";
   @SerializedName(SERIALIZED_NAME_A_OBJ_SYSTEMCONFIGURATIONTYPE)

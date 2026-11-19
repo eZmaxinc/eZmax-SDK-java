@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class EzsigntemplatepublicCreateEzsignfolderV1ResponseMPayload {
   public static final String SERIALIZED_NAME_S_EZSIGNTEMPLATEPUBLIC_SIGNINGURL = "sEzsigntemplatepublicSigningurl";
   @SerializedName(SERIALIZED_NAME_S_EZSIGNTEMPLATEPUBLIC_SIGNINGURL)

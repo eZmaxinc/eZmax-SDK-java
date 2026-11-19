@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class EzsigndocumentDeclineToSignV1Request {
   public static final String SERIALIZED_NAME_S_REASON = "sReason";
   @SerializedName(SERIALIZED_NAME_S_REASON)

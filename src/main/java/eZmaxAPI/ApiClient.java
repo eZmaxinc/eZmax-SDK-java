@@ -92,6 +92,31 @@ public class ApiClient {
       }}
     ),
     new ServerConfiguration(
+      "https://{sInfrastructureenvironmenttypeDescription}.payment.{sInfrastructureregionCode}.ezmax.com/rest",
+      "",
+      new HashMap<String, ServerVariable>() {{
+        put("sInfrastructureenvironmenttypeDescription", new ServerVariable(
+          "The environment on on which to call the API. Should always be \"prod\" unless instructed otherwise by support.",
+          "prod",
+          new HashSet<String>(
+            Arrays.asList(
+              "prod",
+              "dev"
+            )
+          )
+        ));
+        put("sInfrastructureregionCode", new ServerVariable(
+          "The region where your services are hosted.",
+          "ca-central-1",
+          new HashSet<String>(
+            Arrays.asList(
+              "ca-central-1"
+            )
+          )
+        ));
+      }}
+    ),
+    new ServerConfiguration(
       "https://{sInfrastructureenvironmenttypeDescription}.api.global.ezmax.com",
       "The server endpoint where to send your global API requests.",
       new HashMap<String, ServerVariable>() {{
@@ -134,6 +159,11 @@ public class ApiClient {
           )
         ));
       }}
+    ),
+    new ServerConfiguration(
+      "https://www.example.com",
+      "This is an example of an external server.",
+      new HashMap<String, ServerVariable>()
     )
   ));
     protected Integer serverIndex = 0;

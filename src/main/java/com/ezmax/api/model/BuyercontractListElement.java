@@ -53,7 +53,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class BuyercontractListElement {
   public static final String SERIALIZED_NAME_PKI_BUYERCONTRACT_I_D = "pkiBuyercontractID";
   @SerializedName(SERIALIZED_NAME_PKI_BUYERCONTRACT_I_D)

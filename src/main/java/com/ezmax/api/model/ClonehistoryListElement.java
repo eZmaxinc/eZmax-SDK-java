@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class ClonehistoryListElement {
   public static final String SERIALIZED_NAME_PKI_CLONEHISTORY_I_D = "pkiClonehistoryID";
   @SerializedName(SERIALIZED_NAME_PKI_CLONEHISTORY_I_D)

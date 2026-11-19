@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class WebsocketResponseGetWebsocketIDV1MPayload {
   public static final String SERIALIZED_NAME_S_WEBSOCKET_I_D = "sWebsocketID";
   @SerializedName(SERIALIZED_NAME_S_WEBSOCKET_I_D)

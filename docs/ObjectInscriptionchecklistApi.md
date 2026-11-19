@@ -67,7 +67,7 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **sSelector** | **String**| The type of Inscriptionchecklist to return | [enum: All] |
+| **sSelector** | **String**| The type of Inscriptionchecklist to return | [enum: All, Required] |
 | **fkiBuyercontractID** | **String**| Specify which Buyercontract we want to display. | [optional] |
 | **fkiInscriptionID** | **String**| Specify which Inscription we want to display. | [optional] |
 | **fkiInscriptionnotauthenticatedID** | **String**| Specify which Inscriptionnotauthenticated we want to display. | [optional] |

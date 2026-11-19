@@ -413,6 +413,7 @@ docs/CustomCommunicationsenderResponse.md
 docs/CustomContactNameResponse.md
 docs/CustomCreateEzsignelementsPositionedByWordRequest.md
 docs/CustomCreditcardRequest.md
+docs/CustomCreditcardmerchantResponse.md
 docs/CustomCreditcardtransactionResponse.md
 docs/CustomCreditcardtransactionresponseResponse.md
 docs/CustomDiscussionconfigurationResponse.md
@@ -3219,6 +3220,7 @@ src/main/java/com/ezmax/api/model/CustomCommunicationsenderResponse.java
 src/main/java/com/ezmax/api/model/CustomContactNameResponse.java
 src/main/java/com/ezmax/api/model/CustomCreateEzsignelementsPositionedByWordRequest.java
 src/main/java/com/ezmax/api/model/CustomCreditcardRequest.java
+src/main/java/com/ezmax/api/model/CustomCreditcardmerchantResponse.java
 src/main/java/com/ezmax/api/model/CustomCreditcardtransactionResponse.java
 src/main/java/com/ezmax/api/model/CustomCreditcardtransactionresponseResponse.java
 src/main/java/com/ezmax/api/model/CustomDiscussionconfigurationResponse.java

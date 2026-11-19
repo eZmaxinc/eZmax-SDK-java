@@ -54,7 +54,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class NotificationsectionGetNotificationtestsV1ResponseMPayload {
   public static final String SERIALIZED_NAME_A_OBJ_NOTIFICATIONSUBSECTION = "a_objNotificationsubsection";
   @SerializedName(SERIALIZED_NAME_A_OBJ_NOTIFICATIONSUBSECTION)

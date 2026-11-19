@@ -51,7 +51,6 @@ import eZmaxAPI.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
 
-
 public class RealestateboardAutocompleteElementResponse {
   public static final String SERIALIZED_NAME_PKI_REALESTATEBOARD_I_D = "pkiRealestateboardID";
   @SerializedName(SERIALIZED_NAME_PKI_REALESTATEBOARD_I_D)
