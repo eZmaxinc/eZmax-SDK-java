@@ -180,7 +180,7 @@ public class WebhookEzmaxpartnerproductSubscribe {
   }
 
   /**
-   * Get sApikeyApikey
+   * The Apikey for the API key.  This will be hidden if we are not creating or regenerating the Apikey.
    * @return sApikeyApikey
    */
   @javax.annotation.Nonnull
@@ -199,7 +199,7 @@ public class WebhookEzmaxpartnerproductSubscribe {
   }
 
   /**
-   * Get sApikeySecret
+   * The secret of the Apikey
    * @return sApikeySecret
    */
   @javax.annotation.Nonnull

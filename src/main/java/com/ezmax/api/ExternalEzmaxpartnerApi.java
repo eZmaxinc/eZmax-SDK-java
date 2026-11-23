@@ -27,6 +27,7 @@ import com.google.gson.reflect.TypeToken;
 import java.io.IOException;
 
 
+import com.ezmax.api.model.CommonResponseError;
 import com.ezmax.api.model.EzmaxpartnerSubscribeV1Request;
 import com.ezmax.api.model.EzmaxpartnerSubscribeV1Response;
 
@@ -84,6 +85,8 @@ public class ExternalEzmaxpartnerApi {
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 403 </td><td> The request is not allowed to be executed. Look for detail about the error in the body. </td><td>  -  </td></tr>
+        <tr><td> 422 </td><td> The request was syntactically valid but failed because of an interdependance condition. Look for detail about the error in the body. </td><td>  -  </td></tr>
      </table>
      */
     public okhttp3.Call ezmaxpartnerSubscribeV1Call(@javax.annotation.Nonnull EzmaxpartnerSubscribeV1Request ezmaxpartnerSubscribeV1Request, final ApiCallback _callback) throws ApiException {
@@ -153,6 +156,8 @@ public class ExternalEzmaxpartnerApi {
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 403 </td><td> The request is not allowed to be executed. Look for detail about the error in the body. </td><td>  -  </td></tr>
+        <tr><td> 422 </td><td> The request was syntactically valid but failed because of an interdependance condition. Look for detail about the error in the body. </td><td>  -  </td></tr>
      </table>
      */
     public EzmaxpartnerSubscribeV1Response ezmaxpartnerSubscribeV1(@javax.annotation.Nonnull EzmaxpartnerSubscribeV1Request ezmaxpartnerSubscribeV1Request) throws ApiException {
@@ -171,6 +176,8 @@ public class ExternalEzmaxpartnerApi {
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 403 </td><td> The request is not allowed to be executed. Look for detail about the error in the body. </td><td>  -  </td></tr>
+        <tr><td> 422 </td><td> The request was syntactically valid but failed because of an interdependance condition. Look for detail about the error in the body. </td><td>  -  </td></tr>
      </table>
      */
     public ApiResponse<EzmaxpartnerSubscribeV1Response> ezmaxpartnerSubscribeV1WithHttpInfo(@javax.annotation.Nonnull EzmaxpartnerSubscribeV1Request ezmaxpartnerSubscribeV1Request) throws ApiException {
@@ -191,6 +198,8 @@ public class ExternalEzmaxpartnerApi {
        <caption>Response Details</caption>
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 403 </td><td> The request is not allowed to be executed. Look for detail about the error in the body. </td><td>  -  </td></tr>
+        <tr><td> 422 </td><td> The request was syntactically valid but failed because of an interdependance condition. Look for detail about the error in the body. </td><td>  -  </td></tr>
      </table>
      */
     public okhttp3.Call ezmaxpartnerSubscribeV1Async(@javax.annotation.Nonnull EzmaxpartnerSubscribeV1Request ezmaxpartnerSubscribeV1Request, final ApiCallback<EzmaxpartnerSubscribeV1Response> _callback) throws ApiException {

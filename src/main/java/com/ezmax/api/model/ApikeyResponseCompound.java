@@ -232,7 +232,7 @@ public class ApikeyResponseCompound {
   }
 
   /**
-   * The Secret for the API key.  This will be hidden if we are not creating or regenerating the Apikey.
+   * The secret of the Apikey
    * @return sApikeySecret
    */
   @javax.annotation.Nullable
