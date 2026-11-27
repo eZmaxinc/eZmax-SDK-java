@@ -96,7 +96,9 @@ public class ObjectInscriptionchecklistApi {
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
      </table>
+     * @deprecated
      */
+    @Deprecated
     public okhttp3.Call inscriptionchecklistGetAutocompleteV3Call(@javax.annotation.Nonnull String sSelector, @javax.annotation.Nullable String fkiBuyercontractID, @javax.annotation.Nullable String fkiInscriptionID, @javax.annotation.Nullable String fkiInscriptionnotauthenticatedID, @javax.annotation.Nullable String fkiInscriptiontempID, @javax.annotation.Nullable String fkiAgentID, @javax.annotation.Nullable String fkiBrokerID, @javax.annotation.Nullable String fkiOtherincomeID, @javax.annotation.Nullable String fkiRejectedoffertopurchaseID, @javax.annotation.Nullable String eFilterActive, @javax.annotation.Nullable String sQuery, @javax.annotation.Nullable HeaderAcceptLanguage acceptLanguage, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
@@ -187,6 +189,7 @@ public class ObjectInscriptionchecklistApi {
         return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
     }
 
+    @Deprecated
     @SuppressWarnings("rawtypes")
     private okhttp3.Call inscriptionchecklistGetAutocompleteV3ValidateBeforeCall(@javax.annotation.Nonnull String sSelector, @javax.annotation.Nullable String fkiBuyercontractID, @javax.annotation.Nullable String fkiInscriptionID, @javax.annotation.Nullable String fkiInscriptionnotauthenticatedID, @javax.annotation.Nullable String fkiInscriptiontempID, @javax.annotation.Nullable String fkiAgentID, @javax.annotation.Nullable String fkiBrokerID, @javax.annotation.Nullable String fkiOtherincomeID, @javax.annotation.Nullable String fkiRejectedoffertopurchaseID, @javax.annotation.Nullable String eFilterActive, @javax.annotation.Nullable String sQuery, @javax.annotation.Nullable HeaderAcceptLanguage acceptLanguage, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'sSelector' is set
@@ -221,7 +224,9 @@ public class ObjectInscriptionchecklistApi {
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
      </table>
+     * @deprecated
      */
+    @Deprecated
     public InscriptionchecklistGetAutocompleteV3Response inscriptionchecklistGetAutocompleteV3(@javax.annotation.Nonnull String sSelector, @javax.annotation.Nullable String fkiBuyercontractID, @javax.annotation.Nullable String fkiInscriptionID, @javax.annotation.Nullable String fkiInscriptionnotauthenticatedID, @javax.annotation.Nullable String fkiInscriptiontempID, @javax.annotation.Nullable String fkiAgentID, @javax.annotation.Nullable String fkiBrokerID, @javax.annotation.Nullable String fkiOtherincomeID, @javax.annotation.Nullable String fkiRejectedoffertopurchaseID, @javax.annotation.Nullable String eFilterActive, @javax.annotation.Nullable String sQuery, @javax.annotation.Nullable HeaderAcceptLanguage acceptLanguage) throws ApiException {
         ApiResponse<InscriptionchecklistGetAutocompleteV3Response> localVarResp = inscriptionchecklistGetAutocompleteV3WithHttpInfo(sSelector, fkiBuyercontractID, fkiInscriptionID, fkiInscriptionnotauthenticatedID, fkiInscriptiontempID, fkiAgentID, fkiBrokerID, fkiOtherincomeID, fkiRejectedoffertopurchaseID, eFilterActive, sQuery, acceptLanguage);
         return localVarResp.getData();
@@ -250,7 +255,9 @@ public class ObjectInscriptionchecklistApi {
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
      </table>
+     * @deprecated
      */
+    @Deprecated
     public ApiResponse<InscriptionchecklistGetAutocompleteV3Response> inscriptionchecklistGetAutocompleteV3WithHttpInfo(@javax.annotation.Nonnull String sSelector, @javax.annotation.Nullable String fkiBuyercontractID, @javax.annotation.Nullable String fkiInscriptionID, @javax.annotation.Nullable String fkiInscriptionnotauthenticatedID, @javax.annotation.Nullable String fkiInscriptiontempID, @javax.annotation.Nullable String fkiAgentID, @javax.annotation.Nullable String fkiBrokerID, @javax.annotation.Nullable String fkiOtherincomeID, @javax.annotation.Nullable String fkiRejectedoffertopurchaseID, @javax.annotation.Nullable String eFilterActive, @javax.annotation.Nullable String sQuery, @javax.annotation.Nullable HeaderAcceptLanguage acceptLanguage) throws ApiException {
         okhttp3.Call localVarCall = inscriptionchecklistGetAutocompleteV3ValidateBeforeCall(sSelector, fkiBuyercontractID, fkiInscriptionID, fkiInscriptionnotauthenticatedID, fkiInscriptiontempID, fkiAgentID, fkiBrokerID, fkiOtherincomeID, fkiRejectedoffertopurchaseID, eFilterActive, sQuery, acceptLanguage, null);
         Type localVarReturnType = new TypeToken<InscriptionchecklistGetAutocompleteV3Response>(){}.getType();
@@ -281,7 +288,9 @@ public class ObjectInscriptionchecklistApi {
         <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
         <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
      </table>
+     * @deprecated
      */
+    @Deprecated
     public okhttp3.Call inscriptionchecklistGetAutocompleteV3Async(@javax.annotation.Nonnull String sSelector, @javax.annotation.Nullable String fkiBuyercontractID, @javax.annotation.Nullable String fkiInscriptionID, @javax.annotation.Nullable String fkiInscriptionnotauthenticatedID, @javax.annotation.Nullable String fkiInscriptiontempID, @javax.annotation.Nullable String fkiAgentID, @javax.annotation.Nullable String fkiBrokerID, @javax.annotation.Nullable String fkiOtherincomeID, @javax.annotation.Nullable String fkiRejectedoffertopurchaseID, @javax.annotation.Nullable String eFilterActive, @javax.annotation.Nullable String sQuery, @javax.annotation.Nullable HeaderAcceptLanguage acceptLanguage, final ApiCallback<InscriptionchecklistGetAutocompleteV3Response> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = inscriptionchecklistGetAutocompleteV3ValidateBeforeCall(sSelector, fkiBuyercontractID, fkiInscriptionID, fkiInscriptionnotauthenticatedID, fkiInscriptiontempID, fkiAgentID, fkiBrokerID, fkiOtherincomeID, fkiRejectedoffertopurchaseID, eFilterActive, sQuery, acceptLanguage, _callback);
