@@ -2,13 +2,13 @@
 
 # DiscussionImproveMessageV1ResponseMPayload
 
-Payload for POST /1/object/discussion
+Payload for POST /1/object/discussion/improveMessage
 
 ## Properties
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**aPkiDiscussionID** | **List&lt;Integer&gt;** | An array of unique IDs representing the object that were requested to be created.  They are returned in the same order as the array containing the objects to be created that was sent in the request. |  |
+|**tDiscussionMessage** | **String** | The Message of the Discussion |  |
 
 
 

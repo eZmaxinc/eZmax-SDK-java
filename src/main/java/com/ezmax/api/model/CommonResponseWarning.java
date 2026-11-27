@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * Generic Warning Message
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class CommonResponseWarning {
   public static final String SERIALIZED_NAME_S_WARNING_MESSAGE = "sWarningMessage";

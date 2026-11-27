@@ -51,7 +51,7 @@ import eZmaxAPI.JSON;
 /**
  * A Attachmentlog Object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class AttachmentlogResponseCompound {
   public static final String SERIALIZED_NAME_FKI_ATTACHMENT_I_D = "fkiAttachmentID";
@@ -190,7 +190,7 @@ public class AttachmentlogResponseCompound {
   }
 
   /**
-   * The additionnal detail
+   * The additional detail for the Attachmentlog
    * @return sAttachmentlogDetail
    */
   @javax.annotation.Nullable

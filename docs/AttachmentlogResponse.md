@@ -13,7 +13,7 @@ An Attachmentlog Object
 |**objUser** | [**CustomUserNameResponse**](CustomUserNameResponse.md) |  |  |
 |**dtAttachmentlogDatetime** | **String** | The created date |  |
 |**eAttachmentlogType** | **FieldEAttachmentlogType** |  |  |
-|**sAttachmentlogDetail** | **String** | The additionnal detail |  [optional] |
+|**sAttachmentlogDetail** | **String** | The additional detail for the Attachmentlog |  [optional] |
 
 
 

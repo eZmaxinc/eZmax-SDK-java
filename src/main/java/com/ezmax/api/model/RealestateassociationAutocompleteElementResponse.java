@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * A Realestateassociation AutocompleteElement Response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class RealestateassociationAutocompleteElementResponse {
   public static final String SERIALIZED_NAME_PKI_REALESTATEASSOCIATION_I_D = "pkiRealestateassociationID";

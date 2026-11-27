@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * Description of the Paymentterm
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class MultilingualPaymenttermDescription {
   public static final String SERIALIZED_NAME_S_PAYMENTTERM_DESCRIPTION1 = "sPaymenttermDescription1";

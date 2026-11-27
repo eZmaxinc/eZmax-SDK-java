@@ -55,6 +55,7 @@ import com.ezmax.api.model.EzsignfolderGetCommunicationCountV1Response;
 import com.ezmax.api.model.EzsignfolderGetCommunicationListV1Response;
 import com.ezmax.api.model.EzsignfolderGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.EzsignfolderGetCommunicationsendersV1Response;
+import com.ezmax.api.model.EzsignfolderGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.EzsignfolderGetEzsignannotationsV1Response;
 import com.ezmax.api.model.EzsignfolderGetEzsigndocumentsV1Response;
 import com.ezmax.api.model.EzsignfolderGetEzsigndocumentsV2Response;
@@ -82,6 +83,7 @@ import com.ezmax.api.model.EzsignfolderSendV1Request;
 import com.ezmax.api.model.EzsignfolderSendV1Response;
 import com.ezmax.api.model.EzsignfolderSendV3Request;
 import com.ezmax.api.model.EzsignfolderSendV3Response;
+import com.ezmax.api.model.EzsignfolderSyncDocumenttypechecklistV1Response;
 import com.ezmax.api.model.EzsignfolderUnsendV1Response;
 import java.io.File;
 import com.ezmax.api.model.HeaderAcceptLanguage;
@@ -3048,6 +3050,137 @@ public class ObjectEzsignfolderApi {
         return localVarCall;
     }
     /**
+     * Build call for ezsignfolderGetDocumenttypechecklistV1
+     * @param pkiEzsignfolderID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call ezsignfolderGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiEzsignfolderID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/ezsignfolder/{pkiEzsignfolderID}/getDocumenttypechecklist"
+            .replace("{" + "pkiEzsignfolderID" + "}", localVarApiClient.escapeString(pkiEzsignfolderID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call ezsignfolderGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiEzsignfolderID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiEzsignfolderID' is set
+        if (pkiEzsignfolderID == null) {
+            throw new ApiException("Missing the required parameter 'pkiEzsignfolderID' when calling ezsignfolderGetDocumenttypechecklistV1(Async)");
+        }
+
+        return ezsignfolderGetDocumenttypechecklistV1Call(pkiEzsignfolderID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiEzsignfolderID  (required)
+     * @return EzsignfolderGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public EzsignfolderGetDocumenttypechecklistV1Response ezsignfolderGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiEzsignfolderID) throws ApiException {
+        ApiResponse<EzsignfolderGetDocumenttypechecklistV1Response> localVarResp = ezsignfolderGetDocumenttypechecklistV1WithHttpInfo(pkiEzsignfolderID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiEzsignfolderID  (required)
+     * @return ApiResponse&lt;EzsignfolderGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<EzsignfolderGetDocumenttypechecklistV1Response> ezsignfolderGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiEzsignfolderID) throws ApiException {
+        okhttp3.Call localVarCall = ezsignfolderGetDocumenttypechecklistV1ValidateBeforeCall(pkiEzsignfolderID, null);
+        Type localVarReturnType = new TypeToken<EzsignfolderGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiEzsignfolderID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call ezsignfolderGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiEzsignfolderID, final ApiCallback<EzsignfolderGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = ezsignfolderGetDocumenttypechecklistV1ValidateBeforeCall(pkiEzsignfolderID, _callback);
+        Type localVarReturnType = new TypeToken<EzsignfolderGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for ezsignfolderGetEzsignannotationsV1
      * @param pkiEzsignfolderID  (required)
      * @param _callback Callback for upload/download progress
@@ -5882,6 +6015,142 @@ public class ObjectEzsignfolderApi {
 
         okhttp3.Call localVarCall = ezsignfolderSendV3ValidateBeforeCall(pkiEzsignfolderID, ezsignfolderSendV3Request, _callback);
         Type localVarReturnType = new TypeToken<EzsignfolderSendV3Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for ezsignfolderSyncDocumenttypechecklistV1
+     * @param pkiEzsignfolderID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call ezsignfolderSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiEzsignfolderID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/ezsignfolder/{pkiEzsignfolderID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiEzsignfolderID" + "}", localVarApiClient.escapeString(pkiEzsignfolderID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call ezsignfolderSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiEzsignfolderID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiEzsignfolderID' is set
+        if (pkiEzsignfolderID == null) {
+            throw new ApiException("Missing the required parameter 'pkiEzsignfolderID' when calling ezsignfolderSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return ezsignfolderSyncDocumenttypechecklistV1Call(pkiEzsignfolderID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiEzsignfolderID  (required)
+     * @param body  (optional)
+     * @return EzsignfolderSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public EzsignfolderSyncDocumenttypechecklistV1Response ezsignfolderSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiEzsignfolderID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<EzsignfolderSyncDocumenttypechecklistV1Response> localVarResp = ezsignfolderSyncDocumenttypechecklistV1WithHttpInfo(pkiEzsignfolderID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiEzsignfolderID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;EzsignfolderSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<EzsignfolderSyncDocumenttypechecklistV1Response> ezsignfolderSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiEzsignfolderID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = ezsignfolderSyncDocumenttypechecklistV1ValidateBeforeCall(pkiEzsignfolderID, body, null);
+        Type localVarReturnType = new TypeToken<EzsignfolderSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiEzsignfolderID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call ezsignfolderSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiEzsignfolderID, @javax.annotation.Nullable Object body, final ApiCallback<EzsignfolderSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = ezsignfolderSyncDocumenttypechecklistV1ValidateBeforeCall(pkiEzsignfolderID, body, _callback);
+        Type localVarReturnType = new TypeToken<EzsignfolderSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

@@ -63,7 +63,7 @@ import eZmaxAPI.JSON;
 /**
  * Payload for GET /1/object/activesession/getCurrent
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class ActivesessionResponseCompound {
   public static final String SERIALIZED_NAME_E_ACTIVESESSION_USERTYPE = "eActivesessionUsertype";
@@ -450,7 +450,7 @@ public class ActivesessionResponseCompound {
   }
 
   /**
-   * Can access attachment when we clone a user
+   * Whether the user can access attachments when their session is cloned
    * @return bActivesessionAttachment
    */
   @javax.annotation.Nullable

@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * A Ezmaxmaillinglist List Element
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzmaxmaillinglistListElement {
   public static final String SERIALIZED_NAME_PKI_EZMAXMAILLINGLIST_I_D = "pkiEzmaxmaillinglistID";

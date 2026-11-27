@@ -35,8 +35,10 @@ import com.ezmax.api.model.ReconciliationGetCommunicationCountV1Response;
 import com.ezmax.api.model.ReconciliationGetCommunicationListV1Response;
 import com.ezmax.api.model.ReconciliationGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.ReconciliationGetCommunicationsendersV1Response;
+import com.ezmax.api.model.ReconciliationGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.ReconciliationImportIntoEDMV1Request;
 import com.ezmax.api.model.ReconciliationImportIntoEDMV1Response;
+import com.ezmax.api.model.ReconciliationSyncDocumenttypechecklistV1Response;
 
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -888,6 +890,137 @@ public class ObjectReconciliationApi {
         return localVarCall;
     }
     /**
+     * Build call for reconciliationGetDocumenttypechecklistV1
+     * @param pkiReconciliationID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call reconciliationGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiReconciliationID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/reconciliation/{pkiReconciliationID}/getDocumenttypechecklist"
+            .replace("{" + "pkiReconciliationID" + "}", localVarApiClient.escapeString(pkiReconciliationID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call reconciliationGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiReconciliationID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiReconciliationID' is set
+        if (pkiReconciliationID == null) {
+            throw new ApiException("Missing the required parameter 'pkiReconciliationID' when calling reconciliationGetDocumenttypechecklistV1(Async)");
+        }
+
+        return reconciliationGetDocumenttypechecklistV1Call(pkiReconciliationID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiReconciliationID  (required)
+     * @return ReconciliationGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ReconciliationGetDocumenttypechecklistV1Response reconciliationGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiReconciliationID) throws ApiException {
+        ApiResponse<ReconciliationGetDocumenttypechecklistV1Response> localVarResp = reconciliationGetDocumenttypechecklistV1WithHttpInfo(pkiReconciliationID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiReconciliationID  (required)
+     * @return ApiResponse&lt;ReconciliationGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<ReconciliationGetDocumenttypechecklistV1Response> reconciliationGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiReconciliationID) throws ApiException {
+        okhttp3.Call localVarCall = reconciliationGetDocumenttypechecklistV1ValidateBeforeCall(pkiReconciliationID, null);
+        Type localVarReturnType = new TypeToken<ReconciliationGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiReconciliationID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call reconciliationGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiReconciliationID, final ApiCallback<ReconciliationGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = reconciliationGetDocumenttypechecklistV1ValidateBeforeCall(pkiReconciliationID, _callback);
+        Type localVarReturnType = new TypeToken<ReconciliationGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for reconciliationImportIntoEDMV1
      * @param pkiReconciliationID  (required)
      * @param reconciliationImportIntoEDMV1Request  (required)
@@ -1025,6 +1158,142 @@ public class ObjectReconciliationApi {
 
         okhttp3.Call localVarCall = reconciliationImportIntoEDMV1ValidateBeforeCall(pkiReconciliationID, reconciliationImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<ReconciliationImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for reconciliationSyncDocumenttypechecklistV1
+     * @param pkiReconciliationID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call reconciliationSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiReconciliationID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/reconciliation/{pkiReconciliationID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiReconciliationID" + "}", localVarApiClient.escapeString(pkiReconciliationID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call reconciliationSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiReconciliationID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiReconciliationID' is set
+        if (pkiReconciliationID == null) {
+            throw new ApiException("Missing the required parameter 'pkiReconciliationID' when calling reconciliationSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return reconciliationSyncDocumenttypechecklistV1Call(pkiReconciliationID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiReconciliationID  (required)
+     * @param body  (optional)
+     * @return ReconciliationSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ReconciliationSyncDocumenttypechecklistV1Response reconciliationSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiReconciliationID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<ReconciliationSyncDocumenttypechecklistV1Response> localVarResp = reconciliationSyncDocumenttypechecklistV1WithHttpInfo(pkiReconciliationID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiReconciliationID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;ReconciliationSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<ReconciliationSyncDocumenttypechecklistV1Response> reconciliationSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiReconciliationID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = reconciliationSyncDocumenttypechecklistV1ValidateBeforeCall(pkiReconciliationID, body, null);
+        Type localVarReturnType = new TypeToken<ReconciliationSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiReconciliationID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call reconciliationSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiReconciliationID, @javax.annotation.Nullable Object body, final ApiCallback<ReconciliationSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = reconciliationSyncDocumenttypechecklistV1ValidateBeforeCall(pkiReconciliationID, body, _callback);
+        Type localVarReturnType = new TypeToken<ReconciliationSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

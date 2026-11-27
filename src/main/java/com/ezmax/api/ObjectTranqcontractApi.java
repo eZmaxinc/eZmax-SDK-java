@@ -32,8 +32,10 @@ import com.ezmax.api.model.TranqcontractGetCommunicationCountV1Response;
 import com.ezmax.api.model.TranqcontractGetCommunicationListV1Response;
 import com.ezmax.api.model.TranqcontractGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.TranqcontractGetCommunicationsendersV1Response;
+import com.ezmax.api.model.TranqcontractGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.TranqcontractImportIntoEDMV1Request;
 import com.ezmax.api.model.TranqcontractImportIntoEDMV1Response;
+import com.ezmax.api.model.TranqcontractSyncDocumenttypechecklistV1Response;
 
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -603,6 +605,137 @@ public class ObjectTranqcontractApi {
         return localVarCall;
     }
     /**
+     * Build call for tranqcontractGetDocumenttypechecklistV1
+     * @param pkiTranqcontractID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call tranqcontractGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiTranqcontractID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/tranqcontract/{pkiTranqcontractID}/getDocumenttypechecklist"
+            .replace("{" + "pkiTranqcontractID" + "}", localVarApiClient.escapeString(pkiTranqcontractID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call tranqcontractGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiTranqcontractID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiTranqcontractID' is set
+        if (pkiTranqcontractID == null) {
+            throw new ApiException("Missing the required parameter 'pkiTranqcontractID' when calling tranqcontractGetDocumenttypechecklistV1(Async)");
+        }
+
+        return tranqcontractGetDocumenttypechecklistV1Call(pkiTranqcontractID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiTranqcontractID  (required)
+     * @return TranqcontractGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public TranqcontractGetDocumenttypechecklistV1Response tranqcontractGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiTranqcontractID) throws ApiException {
+        ApiResponse<TranqcontractGetDocumenttypechecklistV1Response> localVarResp = tranqcontractGetDocumenttypechecklistV1WithHttpInfo(pkiTranqcontractID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiTranqcontractID  (required)
+     * @return ApiResponse&lt;TranqcontractGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<TranqcontractGetDocumenttypechecklistV1Response> tranqcontractGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiTranqcontractID) throws ApiException {
+        okhttp3.Call localVarCall = tranqcontractGetDocumenttypechecklistV1ValidateBeforeCall(pkiTranqcontractID, null);
+        Type localVarReturnType = new TypeToken<TranqcontractGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiTranqcontractID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call tranqcontractGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiTranqcontractID, final ApiCallback<TranqcontractGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = tranqcontractGetDocumenttypechecklistV1ValidateBeforeCall(pkiTranqcontractID, _callback);
+        Type localVarReturnType = new TypeToken<TranqcontractGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for tranqcontractImportIntoEDMV1
      * @param pkiTranqcontractID  (required)
      * @param tranqcontractImportIntoEDMV1Request  (required)
@@ -740,6 +873,142 @@ public class ObjectTranqcontractApi {
 
         okhttp3.Call localVarCall = tranqcontractImportIntoEDMV1ValidateBeforeCall(pkiTranqcontractID, tranqcontractImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<TranqcontractImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for tranqcontractSyncDocumenttypechecklistV1
+     * @param pkiTranqcontractID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call tranqcontractSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiTranqcontractID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/tranqcontract/{pkiTranqcontractID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiTranqcontractID" + "}", localVarApiClient.escapeString(pkiTranqcontractID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call tranqcontractSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiTranqcontractID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiTranqcontractID' is set
+        if (pkiTranqcontractID == null) {
+            throw new ApiException("Missing the required parameter 'pkiTranqcontractID' when calling tranqcontractSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return tranqcontractSyncDocumenttypechecklistV1Call(pkiTranqcontractID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiTranqcontractID  (required)
+     * @param body  (optional)
+     * @return TranqcontractSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public TranqcontractSyncDocumenttypechecklistV1Response tranqcontractSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiTranqcontractID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<TranqcontractSyncDocumenttypechecklistV1Response> localVarResp = tranqcontractSyncDocumenttypechecklistV1WithHttpInfo(pkiTranqcontractID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiTranqcontractID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;TranqcontractSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<TranqcontractSyncDocumenttypechecklistV1Response> tranqcontractSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiTranqcontractID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = tranqcontractSyncDocumenttypechecklistV1ValidateBeforeCall(pkiTranqcontractID, body, null);
+        Type localVarReturnType = new TypeToken<TranqcontractSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiTranqcontractID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call tranqcontractSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiTranqcontractID, @javax.annotation.Nullable Object body, final ApiCallback<TranqcontractSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = tranqcontractSyncDocumenttypechecklistV1ValidateBeforeCall(pkiTranqcontractID, body, _callback);
+        Type localVarReturnType = new TypeToken<TranqcontractSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

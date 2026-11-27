@@ -13,5 +13,7 @@
 
 * `JUSTIFIED` (value: `"Justified"`)
 
+* `MANDATORY` (value: `"Mandatory"`)
+
 
 

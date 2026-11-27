@@ -52,7 +52,7 @@ import eZmaxAPI.JSON;
 /**
  * A Branding Object and children
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class BrandingRequestCompoundV2 {
   public static final String SERIALIZED_NAME_PKI_BRANDING_I_D = "pkiBrandingID";

@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * Note of the Ezmaxcustomeruser
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class MultilingualEzmaxcustomeruserNote {
   public static final String SERIALIZED_NAME_T_EZMAXCUSTOMERUSER_NOTE1 = "tEzmaxcustomeruserNote1";

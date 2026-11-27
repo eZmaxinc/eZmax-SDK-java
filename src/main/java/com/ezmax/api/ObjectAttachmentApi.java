@@ -165,7 +165,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Delete an existing attachment
-     * Te endpoint allows to delete an attachment.
+     * The endpoint allows to delete an attachment.
      * @param pkiAttachmentID  (required)
      * @param body  (required)
      * @return AttachmentDeleteV1Response
@@ -187,7 +187,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Delete an existing attachment
-     * Te endpoint allows to delete an attachment.
+     * The endpoint allows to delete an attachment.
      * @param pkiAttachmentID  (required)
      * @param body  (required)
      * @return ApiResponse&lt;AttachmentDeleteV1Response&gt;
@@ -210,7 +210,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Delete an existing attachment (asynchronously)
-     * Te endpoint allows to delete an attachment.
+     * The endpoint allows to delete an attachment.
      * @param pkiAttachmentID  (required)
      * @param body  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -726,7 +726,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Restore a deleted attachment
-     * The endpoints allows to restore a previously deleted attachment.
+     * The endpoint allows to restore a previously deleted attachment.
      * @param pkiAttachmentID  (required)
      * @param attachmentRestoreV1Request  (required)
      * @return AttachmentRestoreV1Response
@@ -749,7 +749,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Restore a deleted attachment
-     * The endpoints allows to restore a previously deleted attachment.
+     * The endpoint allows to restore a previously deleted attachment.
      * @param pkiAttachmentID  (required)
      * @param attachmentRestoreV1Request  (required)
      * @return ApiResponse&lt;AttachmentRestoreV1Response&gt;
@@ -773,7 +773,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Restore a deleted attachment (asynchronously)
-     * The endpoints allows to restore a previously deleted attachment.
+     * The endpoint allows to restore a previously deleted attachment.
      * @param pkiAttachmentID  (required)
      * @param attachmentRestoreV1Request  (required)
      * @param _callback The callback to be executed when the API call finishes
@@ -878,7 +878,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Change attachment document type
-     * The endpoint allows to change the checklist document type for an attachment.
+     * The endpoint allows to change the document type for an attachment.
      * @param pkiAttachmentID  (required)
      * @param attachmentSetDocumentTypeV1Request  (required)
      * @return AttachmentSetDocumentTypeV1Response
@@ -900,7 +900,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Change attachment document type
-     * The endpoint allows to change the checklist document type for an attachment.
+     * The endpoint allows to change the document type for an attachment.
      * @param pkiAttachmentID  (required)
      * @param attachmentSetDocumentTypeV1Request  (required)
      * @return ApiResponse&lt;AttachmentSetDocumentTypeV1Response&gt;
@@ -923,7 +923,7 @@ public class ObjectAttachmentApi {
 
     /**
      * Change attachment document type (asynchronously)
-     * The endpoint allows to change the checklist document type for an attachment.
+     * The endpoint allows to change the document type for an attachment.
      * @param pkiAttachmentID  (required)
      * @param attachmentSetDocumentTypeV1Request  (required)
      * @param _callback The callback to be executed when the API call finishes

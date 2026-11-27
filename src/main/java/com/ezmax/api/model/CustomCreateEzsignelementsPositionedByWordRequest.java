@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * A CreateEzsignelementsPositionedByWord object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class CustomCreateEzsignelementsPositionedByWordRequest {
   public static final String SERIALIZED_NAME_S_CREATEEZSIGNELEMENTSPOSITIONEDBYWORD_PATTERN = "sCreateezsignelementspositionedbywordPattern";

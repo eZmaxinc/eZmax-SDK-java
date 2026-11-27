@@ -52,7 +52,7 @@ import eZmaxAPI.JSON;
 /**
  * Payload for GET/1/object/ezsigntemplatepublic/{pkiEzsigntemplatepublicID}/getFormsData
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzsigntemplatepublicGetFormsDataV1ResponseMPayload {
   public static final String SERIALIZED_NAME_A_OBJ_FORMS_DATA_FOLDER = "a_objFormsDataFolder";

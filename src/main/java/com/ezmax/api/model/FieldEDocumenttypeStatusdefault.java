@@ -24,14 +24,16 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The statusdefault of the Documenttype
+ * The default status requirement for the document type
  */
 @JsonAdapter(FieldEDocumenttypeStatusdefault.Adapter.class)
 public enum FieldEDocumenttypeStatusdefault {
   
   NOT_REQUIRED("Not required"),
   
-  REQUIRED("Required");
+  REQUIRED("Required"),
+  
+  MANDATORY("Mandatory");
 
   private String value;
 

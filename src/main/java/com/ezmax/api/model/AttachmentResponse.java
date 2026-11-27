@@ -55,7 +55,7 @@ import eZmaxAPI.JSON;
 /**
  * An Attachment Object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class AttachmentResponse {
   public static final String SERIALIZED_NAME_PKI_ATTACHMENT_I_D = "pkiAttachmentID";
@@ -1252,7 +1252,7 @@ public class AttachmentResponse {
   }
 
   /**
-   * The name of the Documenttype in the language of the requester
+   * The name of the document type in the requester&#39;s language
    * @return sDocumenttypeNameX
    */
   @javax.annotation.Nullable
@@ -1570,7 +1570,7 @@ public class AttachmentResponse {
   }
 
   /**
-   * Whether if it&#39;s deleted
+   * Whether the Attachment is deleted or not
    * @return bAttachmentDeleted
    */
   @javax.annotation.Nonnull
@@ -1589,7 +1589,7 @@ public class AttachmentResponse {
   }
 
   /**
-   * Whether if it&#39;s valid
+   * Whether the Attachment is valid or not
    * @return bAttachmentValid
    */
   @javax.annotation.Nonnull

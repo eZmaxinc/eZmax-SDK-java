@@ -11,20 +11,19 @@ A Documenttype Object and children
 |**pkiDocumenttypeID** | **Integer** | The unique ID of the Documenttype |  [optional] |
 |**objDocumenttypeName** | [**MultilingualDocumenttypeName**](MultilingualDocumenttypeName.md) |  |  |
 |**eDocumenttypeStep** | **ComputedEDocumenttypeStep** |  |  |
-|**sDocumenttypeDefaultfilename** | **String** | The defaultfilename of the Documenttype |  |
-|**bDocumenttypeShowagent** | **Boolean** | Whether if it&#39;s an showagent |  |
+|**sDocumenttypeDefaultfilename** | **String** | The default filename for the document type |  |
+|**bDocumenttypeShowagent** | **Boolean** | Whether the document type should be shown to the agent |  |
 |**bDocumenttypeIsactive** | **Boolean** | Whether the documenttype is active or not |  |
-|**bDocumenttypeIsrequired** | **Boolean** | Whether if it&#39;s an isrequired |  |
-|**bDocumenttypeSale** | **Boolean** | Whether if it&#39;s an sale |  |
-|**bDocumenttypeRental** | **Boolean** | Whether if it&#39;s an rental |  |
-|**bDocumenttypeReference** | **Boolean** | Whether if it&#39;s an reference |  |
-|**bDocumenttypeMortgagereference** | **Boolean** | Whether if it&#39;s an mortgagereference |  |
-|**bDocumenttypeEvaluation** | **Boolean** | Whether if it&#39;s an evaluation |  |
-|**bDocumenttypeConsultation** | **Boolean** | Whether if it&#39;s an consultation |  |
-|**bDocumenttypeOtherservices** | **Boolean** | Whether if it&#39;s an otherservices |  |
-|**bDocumenttypeForeclosedsale** | **Boolean** | Whether if it&#39;s an foreclosedsale |  |
-|**bDocumenttypeCommercialfunding** | **Boolean** | Whether if it&#39;s an commercialfunding |  |
-|**bDocumenttypeCanafe** | **Boolean** | Whether if it&#39;s an canafe |  |
+|**bDocumenttypeSale** | **Boolean** | Whether the document type applies to sale transactions |  |
+|**bDocumenttypeRental** | **Boolean** | Whether the document type applies to rental transactions |  |
+|**bDocumenttypeReference** | **Boolean** | Whether the document type is a reference document |  |
+|**bDocumenttypeMortgagereference** | **Boolean** | Whether the document type is a mortgage reference |  |
+|**bDocumenttypeEvaluation** | **Boolean** | Whether the document type applies to evaluation transactions |  |
+|**bDocumenttypeConsultation** | **Boolean** | Whether the document type applies to consultation transactions |  |
+|**bDocumenttypeOtherservices** | **Boolean** | Whether the document type applies to other services |  |
+|**bDocumenttypeForeclosedsale** | **Boolean** | Whether the document type applies to foreclosed sale transactions |  |
+|**bDocumenttypeCommercialfunding** | **Boolean** | Whether the document type applies to commercial funding transactions |  |
+|**bDocumenttypeCanafe** | **Boolean** | Whether the document type applies to Canafe transactions |  |
 |**eDocumenttypeEzcom** | **FieldEDocumenttypeEzcom** |  |  [optional] |
 |**eDocumenttypePrivacydefault** | **FieldEDocumenttypePrivacydefault** |  |  |
 |**eDocumenttypeStatusdefault** | **FieldEDocumenttypeStatusdefault** |  |  |

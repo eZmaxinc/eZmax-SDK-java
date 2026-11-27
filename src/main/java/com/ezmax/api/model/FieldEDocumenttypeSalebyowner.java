@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The salebyowner of the Documenttype
+ * Whether the document type applies to sale by owner transactions
  */
 @JsonAdapter(FieldEDocumenttypeSalebyowner.Adapter.class)
 public enum FieldEDocumenttypeSalebyowner {

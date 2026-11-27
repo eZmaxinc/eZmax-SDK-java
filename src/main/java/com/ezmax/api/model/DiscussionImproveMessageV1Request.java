@@ -14,7 +14,6 @@
 package com.ezmax.api.model;
 
 import java.util.Objects;
-import com.ezmax.api.model.FieldEDiscussionRobot;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
@@ -50,19 +49,9 @@ import eZmaxAPI.JSON;
 /**
  * Request for POST /1/object/discussion/improveMessage
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class DiscussionImproveMessageV1Request {
-  public static final String SERIALIZED_NAME_FKI_DISCUSSION_I_D = "fkiDiscussionID";
-  @SerializedName(SERIALIZED_NAME_FKI_DISCUSSION_I_D)
-  @javax.annotation.Nullable
-  private Integer fkiDiscussionID;
-
-  public static final String SERIALIZED_NAME_E_DISCUSSION_ROBOT = "eDiscussionRobot";
-  @SerializedName(SERIALIZED_NAME_E_DISCUSSION_ROBOT)
-  @javax.annotation.Nonnull
-  private FieldEDiscussionRobot eDiscussionRobot;
-
   public static final String SERIALIZED_NAME_T_DISCUSSION_MESSAGE = "tDiscussionMessage";
   @SerializedName(SERIALIZED_NAME_T_DISCUSSION_MESSAGE)
   @javax.annotation.Nonnull
@@ -70,46 +59,6 @@ public class DiscussionImproveMessageV1Request {
 
   public DiscussionImproveMessageV1Request() {
   }
-
-  public DiscussionImproveMessageV1Request fkiDiscussionID(@javax.annotation.Nullable Integer fkiDiscussionID) {
-    this.fkiDiscussionID = fkiDiscussionID;
-    return this;
-  }
-
-  /**
-   * The unique ID of the Discussion
-   * minimum: 0
-   * maximum: 16777215
-   * @return fkiDiscussionID
-   */
-  @javax.annotation.Nullable
-  public Integer getFkiDiscussionID() {
-    return fkiDiscussionID;
-  }
-
-  public void setFkiDiscussionID(@javax.annotation.Nullable Integer fkiDiscussionID) {
-    this.fkiDiscussionID = fkiDiscussionID;
-  }
-
-
-  public DiscussionImproveMessageV1Request eDiscussionRobot(@javax.annotation.Nonnull FieldEDiscussionRobot eDiscussionRobot) {
-    this.eDiscussionRobot = eDiscussionRobot;
-    return this;
-  }
-
-  /**
-   * Get eDiscussionRobot
-   * @return eDiscussionRobot
-   */
-  @javax.annotation.Nonnull
-  public FieldEDiscussionRobot geteDiscussionRobot() {
-    return eDiscussionRobot;
-  }
-
-  public void seteDiscussionRobot(@javax.annotation.Nonnull FieldEDiscussionRobot eDiscussionRobot) {
-    this.eDiscussionRobot = eDiscussionRobot;
-  }
-
 
   public DiscussionImproveMessageV1Request tDiscussionMessage(@javax.annotation.Nonnull String tDiscussionMessage) {
     this.tDiscussionMessage = tDiscussionMessage;
@@ -140,22 +89,18 @@ public class DiscussionImproveMessageV1Request {
       return false;
     }
     DiscussionImproveMessageV1Request discussionImproveMessageV1Request = (DiscussionImproveMessageV1Request) o;
-    return Objects.equals(this.fkiDiscussionID, discussionImproveMessageV1Request.fkiDiscussionID) &&
-        Objects.equals(this.eDiscussionRobot, discussionImproveMessageV1Request.eDiscussionRobot) &&
-        Objects.equals(this.tDiscussionMessage, discussionImproveMessageV1Request.tDiscussionMessage);
+    return Objects.equals(this.tDiscussionMessage, discussionImproveMessageV1Request.tDiscussionMessage);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(fkiDiscussionID, eDiscussionRobot, tDiscussionMessage);
+    return Objects.hash(tDiscussionMessage);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class DiscussionImproveMessageV1Request {\n");
-    sb.append("    fkiDiscussionID: ").append(toIndentedString(fkiDiscussionID)).append("\n");
-    sb.append("    eDiscussionRobot: ").append(toIndentedString(eDiscussionRobot)).append("\n");
     sb.append("    tDiscussionMessage: ").append(toIndentedString(tDiscussionMessage)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -175,10 +120,10 @@ public class DiscussionImproveMessageV1Request {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("fkiDiscussionID", "eDiscussionRobot", "tDiscussionMessage"));
+    openapiFields = new HashSet<String>(Arrays.asList("tDiscussionMessage"));
 
     // a set of required properties/fields (JSON key names)
-    openapiRequiredFields = new HashSet<String>(Arrays.asList("eDiscussionRobot", "tDiscussionMessage"));
+    openapiRequiredFields = new HashSet<String>(Arrays.asList("tDiscussionMessage"));
   }
 
   /**
@@ -209,8 +154,6 @@ public class DiscussionImproveMessageV1Request {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // validate the required field `eDiscussionRobot`
-      FieldEDiscussionRobot.validateJsonElement(jsonObj.get("eDiscussionRobot"));
       if (!jsonObj.get("tDiscussionMessage").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `tDiscussionMessage` to be a primitive type in the JSON string but got `%s`", jsonObj.get("tDiscussionMessage").toString()));
       }

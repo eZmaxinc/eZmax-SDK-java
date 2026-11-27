@@ -56,7 +56,7 @@ import eZmaxAPI.JSON;
 /**
  * A Documenttype List Element
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class DocumenttypeListElement {
   public static final String SERIALIZED_NAME_PKI_DOCUMENTTYPE_I_D = "pkiDocumenttypeID";
@@ -83,11 +83,6 @@ public class DocumenttypeListElement {
   @SerializedName(SERIALIZED_NAME_B_DOCUMENTTYPE_ISACTIVE)
   @javax.annotation.Nonnull
   private Boolean bDocumenttypeIsactive;
-
-  public static final String SERIALIZED_NAME_B_DOCUMENTTYPE_ISREQUIRED = "bDocumenttypeIsrequired";
-  @SerializedName(SERIALIZED_NAME_B_DOCUMENTTYPE_ISREQUIRED)
-  @javax.annotation.Nonnull
-  private Boolean bDocumenttypeIsrequired;
 
   public static final String SERIALIZED_NAME_B_DOCUMENTTYPE_SALE = "bDocumenttypeSale";
   @SerializedName(SERIALIZED_NAME_B_DOCUMENTTYPE_SALE)
@@ -204,7 +199,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * The name of the Documenttype in the language of the requester
+   * The name of the document type in the requester&#39;s language
    * @return sDocumenttypeNameX
    */
   @javax.annotation.Nonnull
@@ -223,7 +218,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * The defaultfilename of the Documenttype
+   * The default filename for the document type
    * @return sDocumenttypeDefaultfilename
    */
   @javax.annotation.Nonnull
@@ -242,7 +237,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an showagent
+   * Whether the document type should be shown to the agent
    * @return bDocumenttypeShowagent
    */
   @javax.annotation.Nonnull
@@ -274,32 +269,13 @@ public class DocumenttypeListElement {
   }
 
 
-  public DocumenttypeListElement bDocumenttypeIsrequired(@javax.annotation.Nonnull Boolean bDocumenttypeIsrequired) {
-    this.bDocumenttypeIsrequired = bDocumenttypeIsrequired;
-    return this;
-  }
-
-  /**
-   * Whether if it&#39;s an isrequired
-   * @return bDocumenttypeIsrequired
-   */
-  @javax.annotation.Nonnull
-  public Boolean getbDocumenttypeIsrequired() {
-    return bDocumenttypeIsrequired;
-  }
-
-  public void setbDocumenttypeIsrequired(@javax.annotation.Nonnull Boolean bDocumenttypeIsrequired) {
-    this.bDocumenttypeIsrequired = bDocumenttypeIsrequired;
-  }
-
-
   public DocumenttypeListElement bDocumenttypeSale(@javax.annotation.Nonnull Boolean bDocumenttypeSale) {
     this.bDocumenttypeSale = bDocumenttypeSale;
     return this;
   }
 
   /**
-   * Whether if it&#39;s an sale
+   * Whether the document type applies to sale transactions
    * @return bDocumenttypeSale
    */
   @javax.annotation.Nonnull
@@ -318,7 +294,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an rental
+   * Whether the document type applies to rental transactions
    * @return bDocumenttypeRental
    */
   @javax.annotation.Nonnull
@@ -337,7 +313,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an reference
+   * Whether the document type is a reference document
    * @return bDocumenttypeReference
    */
   @javax.annotation.Nonnull
@@ -356,7 +332,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an mortgagereference
+   * Whether the document type is a mortgage reference
    * @return bDocumenttypeMortgagereference
    */
   @javax.annotation.Nonnull
@@ -375,7 +351,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an evaluation
+   * Whether the document type applies to evaluation transactions
    * @return bDocumenttypeEvaluation
    */
   @javax.annotation.Nonnull
@@ -394,7 +370,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an consultation
+   * Whether the document type applies to consultation transactions
    * @return bDocumenttypeConsultation
    */
   @javax.annotation.Nonnull
@@ -413,7 +389,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an otherservices
+   * Whether the document type applies to other services
    * @return bDocumenttypeOtherservices
    */
   @javax.annotation.Nonnull
@@ -432,7 +408,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an foreclosedsale
+   * Whether the document type applies to foreclosed sale transactions
    * @return bDocumenttypeForeclosedsale
    */
   @javax.annotation.Nonnull
@@ -451,7 +427,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an commercialfunding
+   * Whether the document type applies to commercial funding transactions
    * @return bDocumenttypeCommercialfunding
    */
   @javax.annotation.Nonnull
@@ -470,7 +446,7 @@ public class DocumenttypeListElement {
   }
 
   /**
-   * Whether if it&#39;s an canafe
+   * Whether the document type applies to Canafe transactions
    * @return bDocumenttypeCanafe
    */
   @javax.annotation.Nonnull
@@ -631,7 +607,6 @@ public class DocumenttypeListElement {
         Objects.equals(this.sDocumenttypeDefaultfilename, documenttypeListElement.sDocumenttypeDefaultfilename) &&
         Objects.equals(this.bDocumenttypeShowagent, documenttypeListElement.bDocumenttypeShowagent) &&
         Objects.equals(this.bDocumenttypeIsactive, documenttypeListElement.bDocumenttypeIsactive) &&
-        Objects.equals(this.bDocumenttypeIsrequired, documenttypeListElement.bDocumenttypeIsrequired) &&
         Objects.equals(this.bDocumenttypeSale, documenttypeListElement.bDocumenttypeSale) &&
         Objects.equals(this.bDocumenttypeRental, documenttypeListElement.bDocumenttypeRental) &&
         Objects.equals(this.bDocumenttypeReference, documenttypeListElement.bDocumenttypeReference) &&
@@ -653,7 +628,7 @@ public class DocumenttypeListElement {
 
   @Override
   public int hashCode() {
-    return Objects.hash(pkiDocumenttypeID, sDocumenttypeNameX, sDocumenttypeDefaultfilename, bDocumenttypeShowagent, bDocumenttypeIsactive, bDocumenttypeIsrequired, bDocumenttypeSale, bDocumenttypeRental, bDocumenttypeReference, bDocumenttypeMortgagereference, bDocumenttypeEvaluation, bDocumenttypeConsultation, bDocumenttypeOtherservices, bDocumenttypeForeclosedsale, bDocumenttypeCommercialfunding, bDocumenttypeCanafe, eDocumenttypeEzcom, eDocumenttypePrivacydefault, eDocumenttypeStatusdefault, eDocumenttypeSalebyowner, eDocumenttypeSaledisplaybyrole, eDocumenttypeTransactiontype, eDocumenttypeRepossession);
+    return Objects.hash(pkiDocumenttypeID, sDocumenttypeNameX, sDocumenttypeDefaultfilename, bDocumenttypeShowagent, bDocumenttypeIsactive, bDocumenttypeSale, bDocumenttypeRental, bDocumenttypeReference, bDocumenttypeMortgagereference, bDocumenttypeEvaluation, bDocumenttypeConsultation, bDocumenttypeOtherservices, bDocumenttypeForeclosedsale, bDocumenttypeCommercialfunding, bDocumenttypeCanafe, eDocumenttypeEzcom, eDocumenttypePrivacydefault, eDocumenttypeStatusdefault, eDocumenttypeSalebyowner, eDocumenttypeSaledisplaybyrole, eDocumenttypeTransactiontype, eDocumenttypeRepossession);
   }
 
   @Override
@@ -665,7 +640,6 @@ public class DocumenttypeListElement {
     sb.append("    sDocumenttypeDefaultfilename: ").append(toIndentedString(sDocumenttypeDefaultfilename)).append("\n");
     sb.append("    bDocumenttypeShowagent: ").append(toIndentedString(bDocumenttypeShowagent)).append("\n");
     sb.append("    bDocumenttypeIsactive: ").append(toIndentedString(bDocumenttypeIsactive)).append("\n");
-    sb.append("    bDocumenttypeIsrequired: ").append(toIndentedString(bDocumenttypeIsrequired)).append("\n");
     sb.append("    bDocumenttypeSale: ").append(toIndentedString(bDocumenttypeSale)).append("\n");
     sb.append("    bDocumenttypeRental: ").append(toIndentedString(bDocumenttypeRental)).append("\n");
     sb.append("    bDocumenttypeReference: ").append(toIndentedString(bDocumenttypeReference)).append("\n");
@@ -701,10 +675,10 @@ public class DocumenttypeListElement {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("pkiDocumenttypeID", "sDocumenttypeNameX", "sDocumenttypeDefaultfilename", "bDocumenttypeShowagent", "bDocumenttypeIsactive", "bDocumenttypeIsrequired", "bDocumenttypeSale", "bDocumenttypeRental", "bDocumenttypeReference", "bDocumenttypeMortgagereference", "bDocumenttypeEvaluation", "bDocumenttypeConsultation", "bDocumenttypeOtherservices", "bDocumenttypeForeclosedsale", "bDocumenttypeCommercialfunding", "bDocumenttypeCanafe", "eDocumenttypeEzcom", "eDocumenttypePrivacydefault", "eDocumenttypeStatusdefault", "eDocumenttypeSalebyowner", "eDocumenttypeSaledisplaybyrole", "eDocumenttypeTransactiontype", "eDocumenttypeRepossession"));
+    openapiFields = new HashSet<String>(Arrays.asList("pkiDocumenttypeID", "sDocumenttypeNameX", "sDocumenttypeDefaultfilename", "bDocumenttypeShowagent", "bDocumenttypeIsactive", "bDocumenttypeSale", "bDocumenttypeRental", "bDocumenttypeReference", "bDocumenttypeMortgagereference", "bDocumenttypeEvaluation", "bDocumenttypeConsultation", "bDocumenttypeOtherservices", "bDocumenttypeForeclosedsale", "bDocumenttypeCommercialfunding", "bDocumenttypeCanafe", "eDocumenttypeEzcom", "eDocumenttypePrivacydefault", "eDocumenttypeStatusdefault", "eDocumenttypeSalebyowner", "eDocumenttypeSaledisplaybyrole", "eDocumenttypeTransactiontype", "eDocumenttypeRepossession"));
 
     // a set of required properties/fields (JSON key names)
-    openapiRequiredFields = new HashSet<String>(Arrays.asList("pkiDocumenttypeID", "sDocumenttypeNameX", "sDocumenttypeDefaultfilename", "bDocumenttypeShowagent", "bDocumenttypeIsactive", "bDocumenttypeIsrequired", "bDocumenttypeSale", "bDocumenttypeRental", "bDocumenttypeReference", "bDocumenttypeMortgagereference", "bDocumenttypeEvaluation", "bDocumenttypeConsultation", "bDocumenttypeOtherservices", "bDocumenttypeForeclosedsale", "bDocumenttypeCommercialfunding", "bDocumenttypeCanafe", "eDocumenttypePrivacydefault", "eDocumenttypeStatusdefault", "eDocumenttypeSalebyowner", "eDocumenttypeSaledisplaybyrole", "eDocumenttypeTransactiontype", "eDocumenttypeRepossession"));
+    openapiRequiredFields = new HashSet<String>(Arrays.asList("pkiDocumenttypeID", "sDocumenttypeNameX", "sDocumenttypeDefaultfilename", "bDocumenttypeShowagent", "bDocumenttypeIsactive", "bDocumenttypeSale", "bDocumenttypeRental", "bDocumenttypeReference", "bDocumenttypeMortgagereference", "bDocumenttypeEvaluation", "bDocumenttypeConsultation", "bDocumenttypeOtherservices", "bDocumenttypeForeclosedsale", "bDocumenttypeCommercialfunding", "bDocumenttypeCanafe", "eDocumenttypePrivacydefault", "eDocumenttypeStatusdefault", "eDocumenttypeSalebyowner", "eDocumenttypeSaledisplaybyrole", "eDocumenttypeTransactiontype", "eDocumenttypeRepossession"));
   }
 
   /**

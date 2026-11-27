@@ -50,7 +50,7 @@ import eZmaxAPI.JSON;
 /**
  * An Ezsignsignaturepaymentdetail Object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzsignsignaturepaymentdetailRequest {
   public static final String SERIALIZED_NAME_PKI_EZSIGNSIGNATUREPAYMENTDETAIL_I_D = "pkiEzsignsignaturepaymentdetailID";

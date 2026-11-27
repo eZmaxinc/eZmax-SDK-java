@@ -28,8 +28,10 @@ import java.io.IOException;
 
 
 import com.ezmax.api.model.CommonResponseError;
+import com.ezmax.api.model.CommunicationGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.CommunicationSendV1Request;
 import com.ezmax.api.model.CommunicationSendV1Response;
+import com.ezmax.api.model.CommunicationSyncDocumenttypechecklistV1Response;
 
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -202,6 +204,137 @@ public class ObjectCommunicationApi {
         return localVarCall;
     }
     /**
+     * Build call for communicationGetDocumenttypechecklistV1
+     * @param pkiCommunicationID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call communicationGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiCommunicationID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/communication/{pkiCommunicationID}/getDocumenttypechecklist"
+            .replace("{" + "pkiCommunicationID" + "}", localVarApiClient.escapeString(pkiCommunicationID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call communicationGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiCommunicationID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiCommunicationID' is set
+        if (pkiCommunicationID == null) {
+            throw new ApiException("Missing the required parameter 'pkiCommunicationID' when calling communicationGetDocumenttypechecklistV1(Async)");
+        }
+
+        return communicationGetDocumenttypechecklistV1Call(pkiCommunicationID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiCommunicationID  (required)
+     * @return CommunicationGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public CommunicationGetDocumenttypechecklistV1Response communicationGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiCommunicationID) throws ApiException {
+        ApiResponse<CommunicationGetDocumenttypechecklistV1Response> localVarResp = communicationGetDocumenttypechecklistV1WithHttpInfo(pkiCommunicationID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiCommunicationID  (required)
+     * @return ApiResponse&lt;CommunicationGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<CommunicationGetDocumenttypechecklistV1Response> communicationGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiCommunicationID) throws ApiException {
+        okhttp3.Call localVarCall = communicationGetDocumenttypechecklistV1ValidateBeforeCall(pkiCommunicationID, null);
+        Type localVarReturnType = new TypeToken<CommunicationGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiCommunicationID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call communicationGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiCommunicationID, final ApiCallback<CommunicationGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = communicationGetDocumenttypechecklistV1ValidateBeforeCall(pkiCommunicationID, _callback);
+        Type localVarReturnType = new TypeToken<CommunicationGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for communicationSendV1
      * @param communicationSendV1Request  (required)
      * @param _callback Callback for upload/download progress
@@ -325,6 +458,142 @@ public class ObjectCommunicationApi {
 
         okhttp3.Call localVarCall = communicationSendV1ValidateBeforeCall(communicationSendV1Request, _callback);
         Type localVarReturnType = new TypeToken<CommunicationSendV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for communicationSyncDocumenttypechecklistV1
+     * @param pkiCommunicationID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call communicationSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiCommunicationID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/communication/{pkiCommunicationID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiCommunicationID" + "}", localVarApiClient.escapeString(pkiCommunicationID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call communicationSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiCommunicationID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiCommunicationID' is set
+        if (pkiCommunicationID == null) {
+            throw new ApiException("Missing the required parameter 'pkiCommunicationID' when calling communicationSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return communicationSyncDocumenttypechecklistV1Call(pkiCommunicationID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiCommunicationID  (required)
+     * @param body  (optional)
+     * @return CommunicationSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public CommunicationSyncDocumenttypechecklistV1Response communicationSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiCommunicationID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<CommunicationSyncDocumenttypechecklistV1Response> localVarResp = communicationSyncDocumenttypechecklistV1WithHttpInfo(pkiCommunicationID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiCommunicationID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;CommunicationSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<CommunicationSyncDocumenttypechecklistV1Response> communicationSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiCommunicationID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = communicationSyncDocumenttypechecklistV1ValidateBeforeCall(pkiCommunicationID, body, null);
+        Type localVarReturnType = new TypeToken<CommunicationSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiCommunicationID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call communicationSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiCommunicationID, @javax.annotation.Nullable Object body, final ApiCallback<CommunicationSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = communicationSyncDocumenttypechecklistV1ValidateBeforeCall(pkiCommunicationID, body, _callback);
+        Type localVarReturnType = new TypeToken<CommunicationSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * A Domain List Element
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class DomainListElement {
   public static final String SERIALIZED_NAME_PKI_DOMAIN_I_D = "pkiDomainID";

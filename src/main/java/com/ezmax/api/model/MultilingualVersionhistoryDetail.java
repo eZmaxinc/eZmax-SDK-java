@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * Detail of the Versionhistory
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class MultilingualVersionhistoryDetail {
   public static final String SERIALIZED_NAME_T_VERSIONHISTORY_DETAIL1 = "tVersionhistoryDetail1";

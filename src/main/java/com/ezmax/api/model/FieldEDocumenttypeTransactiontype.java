@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The transactiontype of the Documenttype
+ * The transaction type for which the document is applicable
  */
 @JsonAdapter(FieldEDocumenttypeTransactiontype.Adapter.class)
 public enum FieldEDocumenttypeTransactiontype {

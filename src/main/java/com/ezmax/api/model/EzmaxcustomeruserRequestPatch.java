@@ -50,7 +50,7 @@ import eZmaxAPI.JSON;
 /**
  * A Ezmaxcustomeruser Object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzmaxcustomeruserRequestPatch {
   public static final String SERIALIZED_NAME_OBJ_EZMAXCUSTOMERUSER_NOTE = "objEzmaxcustomeruserNote";

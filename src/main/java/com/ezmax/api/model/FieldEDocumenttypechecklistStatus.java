@@ -35,7 +35,9 @@ public enum FieldEDocumenttypechecklistStatus {
   
   FILED("Filed"),
   
-  JUSTIFIED("Justified");
+  JUSTIFIED("Justified"),
+  
+  MANDATORY("Mandatory");
 
   private String value;
 

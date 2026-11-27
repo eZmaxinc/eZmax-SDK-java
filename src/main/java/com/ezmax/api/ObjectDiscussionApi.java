@@ -672,7 +672,7 @@ public class ObjectDiscussionApi {
 
     /**
      * Improve a message using the AI
-     * Improve a message using the AI.
+     * The endpoint allows to improve a discussion message using the AI.
      * @param discussionImproveMessageV1Request  (required)
      * @return DiscussionImproveMessageV1Response
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -691,7 +691,7 @@ public class ObjectDiscussionApi {
 
     /**
      * Improve a message using the AI
-     * Improve a message using the AI.
+     * The endpoint allows to improve a discussion message using the AI.
      * @param discussionImproveMessageV1Request  (required)
      * @return ApiResponse&lt;DiscussionImproveMessageV1Response&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -711,7 +711,7 @@ public class ObjectDiscussionApi {
 
     /**
      * Improve a message using the AI (asynchronously)
-     * Improve a message using the AI.
+     * The endpoint allows to improve a discussion message using the AI.
      * @param discussionImproveMessageV1Request  (required)
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call

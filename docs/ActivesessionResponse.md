@@ -18,7 +18,7 @@ An Activesession Object
 |**sDepartmentNameX** | **String** | The Name of the Department in the language of the requester |  |
 |**bActivesessionDebug** | **Boolean** | Whether the active session is in debug or not |  |
 |**bActivesessionIssuperadmin** | **Boolean** | Whether the active session is superadmin or not |  |
-|**bActivesessionAttachment** | **Boolean** | Can access attachment when we clone a user |  [optional] |
+|**bActivesessionAttachment** | **Boolean** | Whether the user can access attachments when their session is cloned |  [optional] |
 |**bActivesessionCanafe** | **Boolean** | Can access canafe when we clone a user |  [optional] |
 |**bActivesessionFinancial** | **Boolean** | Can access financial element when we clone a user |  [optional] |
 |**bActivesessionRealestatecompleted** | **Boolean** | Can access closed realestate folders when we clone a user |  [optional] |

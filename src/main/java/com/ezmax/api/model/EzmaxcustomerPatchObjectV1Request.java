@@ -50,7 +50,7 @@ import eZmaxAPI.JSON;
 /**
  * Request for PATCH /1/object/ezmaxcustomer/{pkiEzmaxcustomerID}
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzmaxcustomerPatchObjectV1Request {
   public static final String SERIALIZED_NAME_OBJ_EZMAXCUSTOMER = "objEzmaxcustomer";

@@ -8,8 +8,6 @@ Request for POST /1/object/discussion/improveMessage
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**fkiDiscussionID** | **Integer** | The unique ID of the Discussion |  [optional] |
-|**eDiscussionRobot** | **FieldEDiscussionRobot** |  |  |
 |**tDiscussionMessage** | **String** | The Message of the Discussion |  |
 
 

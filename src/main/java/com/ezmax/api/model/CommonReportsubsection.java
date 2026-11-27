@@ -53,7 +53,7 @@ import eZmaxAPI.JSON;
 /**
  * A Subsection in a Reportsection. It contains 3 Reportsubsectionparts (Header, Body and Footer) 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class CommonReportsubsection {
   public static final String SERIALIZED_NAME_A_OBJ_REPORTCOLUMN = "a_objReportcolumn";

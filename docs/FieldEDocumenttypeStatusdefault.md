@@ -9,5 +9,7 @@
 
 * `REQUIRED` (value: `"Required"`)
 
+* `MANDATORY` (value: `"Mandatory"`)
+
 
 

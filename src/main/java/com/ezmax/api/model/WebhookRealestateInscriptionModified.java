@@ -54,7 +54,7 @@ import eZmaxAPI.JSON;
 /**
  * This is a webhook for a RealestateInscriptionModified event
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class WebhookRealestateInscriptionModified {
   public static final String SERIALIZED_NAME_OBJ_WEBHOOK = "objWebhook";

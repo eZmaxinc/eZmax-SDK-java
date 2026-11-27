@@ -33,9 +33,11 @@ import com.ezmax.api.model.BuyercontractGetCommunicationCountV1Response;
 import com.ezmax.api.model.BuyercontractGetCommunicationListV1Response;
 import com.ezmax.api.model.BuyercontractGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.BuyercontractGetCommunicationsendersV1Response;
+import com.ezmax.api.model.BuyercontractGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.BuyercontractGetListV1Response;
 import com.ezmax.api.model.BuyercontractImportIntoEDMV1Request;
 import com.ezmax.api.model.BuyercontractImportIntoEDMV1Response;
+import com.ezmax.api.model.BuyercontractSyncDocumenttypechecklistV1Response;
 import com.ezmax.api.model.CommonResponseError;
 import java.io.File;
 import com.ezmax.api.model.HeaderAcceptLanguage;
@@ -882,6 +884,137 @@ public class ObjectBuyercontractApi {
         return localVarCall;
     }
     /**
+     * Build call for buyercontractGetDocumenttypechecklistV1
+     * @param pkiBuyercontractID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call buyercontractGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiBuyercontractID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/buyercontract/{pkiBuyercontractID}/getDocumenttypechecklist"
+            .replace("{" + "pkiBuyercontractID" + "}", localVarApiClient.escapeString(pkiBuyercontractID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call buyercontractGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiBuyercontractID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiBuyercontractID' is set
+        if (pkiBuyercontractID == null) {
+            throw new ApiException("Missing the required parameter 'pkiBuyercontractID' when calling buyercontractGetDocumenttypechecklistV1(Async)");
+        }
+
+        return buyercontractGetDocumenttypechecklistV1Call(pkiBuyercontractID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiBuyercontractID  (required)
+     * @return BuyercontractGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public BuyercontractGetDocumenttypechecklistV1Response buyercontractGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiBuyercontractID) throws ApiException {
+        ApiResponse<BuyercontractGetDocumenttypechecklistV1Response> localVarResp = buyercontractGetDocumenttypechecklistV1WithHttpInfo(pkiBuyercontractID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiBuyercontractID  (required)
+     * @return ApiResponse&lt;BuyercontractGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<BuyercontractGetDocumenttypechecklistV1Response> buyercontractGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiBuyercontractID) throws ApiException {
+        okhttp3.Call localVarCall = buyercontractGetDocumenttypechecklistV1ValidateBeforeCall(pkiBuyercontractID, null);
+        Type localVarReturnType = new TypeToken<BuyercontractGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiBuyercontractID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call buyercontractGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiBuyercontractID, final ApiCallback<BuyercontractGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = buyercontractGetDocumenttypechecklistV1ValidateBeforeCall(pkiBuyercontractID, _callback);
+        Type localVarReturnType = new TypeToken<BuyercontractGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for buyercontractGetListV1
      * @param eOrderBy Specify how you want the results to be sorted (optional)
      * @param iRowMax  (optional)
@@ -1182,6 +1315,142 @@ public class ObjectBuyercontractApi {
 
         okhttp3.Call localVarCall = buyercontractImportIntoEDMV1ValidateBeforeCall(pkiBuyercontractID, buyercontractImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<BuyercontractImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for buyercontractSyncDocumenttypechecklistV1
+     * @param pkiBuyercontractID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call buyercontractSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiBuyercontractID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/buyercontract/{pkiBuyercontractID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiBuyercontractID" + "}", localVarApiClient.escapeString(pkiBuyercontractID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call buyercontractSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiBuyercontractID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiBuyercontractID' is set
+        if (pkiBuyercontractID == null) {
+            throw new ApiException("Missing the required parameter 'pkiBuyercontractID' when calling buyercontractSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return buyercontractSyncDocumenttypechecklistV1Call(pkiBuyercontractID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiBuyercontractID  (required)
+     * @param body  (optional)
+     * @return BuyercontractSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public BuyercontractSyncDocumenttypechecklistV1Response buyercontractSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiBuyercontractID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<BuyercontractSyncDocumenttypechecklistV1Response> localVarResp = buyercontractSyncDocumenttypechecklistV1WithHttpInfo(pkiBuyercontractID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiBuyercontractID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;BuyercontractSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<BuyercontractSyncDocumenttypechecklistV1Response> buyercontractSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiBuyercontractID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = buyercontractSyncDocumenttypechecklistV1ValidateBeforeCall(pkiBuyercontractID, body, null);
+        Type localVarReturnType = new TypeToken<BuyercontractSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiBuyercontractID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call buyercontractSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiBuyercontractID, @javax.annotation.Nullable Object body, final ApiCallback<BuyercontractSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = buyercontractSyncDocumenttypechecklistV1ValidateBeforeCall(pkiBuyercontractID, body, _callback);
+        Type localVarReturnType = new TypeToken<BuyercontractSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

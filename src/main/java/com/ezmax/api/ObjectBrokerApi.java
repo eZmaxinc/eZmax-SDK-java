@@ -34,9 +34,11 @@ import com.ezmax.api.model.BrokerGetCommunicationCountV1Response;
 import com.ezmax.api.model.BrokerGetCommunicationListV1Response;
 import com.ezmax.api.model.BrokerGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.BrokerGetCommunicationsendersV1Response;
+import com.ezmax.api.model.BrokerGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.BrokerGetListV1Response;
 import com.ezmax.api.model.BrokerImportIntoEDMV1Request;
 import com.ezmax.api.model.BrokerImportIntoEDMV1Response;
+import com.ezmax.api.model.BrokerSyncDocumenttypechecklistV1Response;
 import com.ezmax.api.model.CommonResponseError;
 import java.io.File;
 import com.ezmax.api.model.HeaderAcceptLanguage;
@@ -1035,6 +1037,137 @@ public class ObjectBrokerApi {
         return localVarCall;
     }
     /**
+     * Build call for brokerGetDocumenttypechecklistV1
+     * @param pkiBrokerID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call brokerGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiBrokerID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/broker/{pkiBrokerID}/getDocumenttypechecklist"
+            .replace("{" + "pkiBrokerID" + "}", localVarApiClient.escapeString(pkiBrokerID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call brokerGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiBrokerID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiBrokerID' is set
+        if (pkiBrokerID == null) {
+            throw new ApiException("Missing the required parameter 'pkiBrokerID' when calling brokerGetDocumenttypechecklistV1(Async)");
+        }
+
+        return brokerGetDocumenttypechecklistV1Call(pkiBrokerID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiBrokerID  (required)
+     * @return BrokerGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public BrokerGetDocumenttypechecklistV1Response brokerGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiBrokerID) throws ApiException {
+        ApiResponse<BrokerGetDocumenttypechecklistV1Response> localVarResp = brokerGetDocumenttypechecklistV1WithHttpInfo(pkiBrokerID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiBrokerID  (required)
+     * @return ApiResponse&lt;BrokerGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<BrokerGetDocumenttypechecklistV1Response> brokerGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiBrokerID) throws ApiException {
+        okhttp3.Call localVarCall = brokerGetDocumenttypechecklistV1ValidateBeforeCall(pkiBrokerID, null);
+        Type localVarReturnType = new TypeToken<BrokerGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiBrokerID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call brokerGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiBrokerID, final ApiCallback<BrokerGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = brokerGetDocumenttypechecklistV1ValidateBeforeCall(pkiBrokerID, _callback);
+        Type localVarReturnType = new TypeToken<BrokerGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for brokerGetListV1
      * @param eOrderBy Specify how you want the results to be sorted (optional)
      * @param iRowMax  (optional)
@@ -1335,6 +1468,142 @@ public class ObjectBrokerApi {
 
         okhttp3.Call localVarCall = brokerImportIntoEDMV1ValidateBeforeCall(pkiBrokerID, brokerImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<BrokerImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for brokerSyncDocumenttypechecklistV1
+     * @param pkiBrokerID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call brokerSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiBrokerID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/broker/{pkiBrokerID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiBrokerID" + "}", localVarApiClient.escapeString(pkiBrokerID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call brokerSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiBrokerID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiBrokerID' is set
+        if (pkiBrokerID == null) {
+            throw new ApiException("Missing the required parameter 'pkiBrokerID' when calling brokerSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return brokerSyncDocumenttypechecklistV1Call(pkiBrokerID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiBrokerID  (required)
+     * @param body  (optional)
+     * @return BrokerSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public BrokerSyncDocumenttypechecklistV1Response brokerSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiBrokerID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<BrokerSyncDocumenttypechecklistV1Response> localVarResp = brokerSyncDocumenttypechecklistV1WithHttpInfo(pkiBrokerID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiBrokerID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;BrokerSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<BrokerSyncDocumenttypechecklistV1Response> brokerSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiBrokerID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = brokerSyncDocumenttypechecklistV1ValidateBeforeCall(pkiBrokerID, body, null);
+        Type localVarReturnType = new TypeToken<BrokerSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiBrokerID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call brokerSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiBrokerID, @javax.annotation.Nullable Object body, final ApiCallback<BrokerSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = brokerSyncDocumenttypechecklistV1ValidateBeforeCall(pkiBrokerID, body, _callback);
+        Type localVarReturnType = new TypeToken<BrokerSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

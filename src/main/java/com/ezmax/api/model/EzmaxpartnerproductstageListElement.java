@@ -51,7 +51,7 @@ import eZmaxAPI.JSON;
 /**
  * A Ezmaxpartnerproductstage List Element
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzmaxpartnerproductstageListElement {
   public static final String SERIALIZED_NAME_PKI_EZMAXPARTNERPRODUCTSTAGE_I_D = "pkiEzmaxpartnerproductstageID";

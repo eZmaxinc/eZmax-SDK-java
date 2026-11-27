@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The privacydefault of the Documenttype
+ * The default privacy setting for the document type
  */
 @JsonAdapter(FieldEDocumenttypePrivacydefault.Adapter.class)
 public enum FieldEDocumenttypePrivacydefault {

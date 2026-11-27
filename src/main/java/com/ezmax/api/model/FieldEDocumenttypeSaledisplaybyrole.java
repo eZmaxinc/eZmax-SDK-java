@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The saledisplaybyrole of the Documenttype
+ * The role that determines document display in sale transactions
  */
 @JsonAdapter(FieldEDocumenttypeSaledisplaybyrole.Adapter.class)
 public enum FieldEDocumenttypeSaledisplaybyrole {

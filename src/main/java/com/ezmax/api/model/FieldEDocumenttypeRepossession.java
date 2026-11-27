@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The repossession of the Documenttype
+ * Whether the document type applies to repossession transactions
  */
 @JsonAdapter(FieldEDocumenttypeRepossession.Adapter.class)
 public enum FieldEDocumenttypeRepossession {

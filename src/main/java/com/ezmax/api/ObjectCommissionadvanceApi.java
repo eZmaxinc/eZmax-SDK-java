@@ -33,8 +33,10 @@ import com.ezmax.api.model.CommissionadvanceGetCommunicationCountV1Response;
 import com.ezmax.api.model.CommissionadvanceGetCommunicationListV1Response;
 import com.ezmax.api.model.CommissionadvanceGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.CommissionadvanceGetCommunicationsendersV1Response;
+import com.ezmax.api.model.CommissionadvanceGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.CommissionadvanceImportIntoEDMV1Request;
 import com.ezmax.api.model.CommissionadvanceImportIntoEDMV1Response;
+import com.ezmax.api.model.CommissionadvanceSyncDocumenttypechecklistV1Response;
 import com.ezmax.api.model.CommonResponseError;
 import java.io.File;
 
@@ -888,6 +890,137 @@ public class ObjectCommissionadvanceApi {
         return localVarCall;
     }
     /**
+     * Build call for commissionadvanceGetDocumenttypechecklistV1
+     * @param pkiCommissionadvanceID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call commissionadvanceGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/commissionadvance/{pkiCommissionadvanceID}/getDocumenttypechecklist"
+            .replace("{" + "pkiCommissionadvanceID" + "}", localVarApiClient.escapeString(pkiCommissionadvanceID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call commissionadvanceGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiCommissionadvanceID' is set
+        if (pkiCommissionadvanceID == null) {
+            throw new ApiException("Missing the required parameter 'pkiCommissionadvanceID' when calling commissionadvanceGetDocumenttypechecklistV1(Async)");
+        }
+
+        return commissionadvanceGetDocumenttypechecklistV1Call(pkiCommissionadvanceID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiCommissionadvanceID  (required)
+     * @return CommissionadvanceGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public CommissionadvanceGetDocumenttypechecklistV1Response commissionadvanceGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiCommissionadvanceID) throws ApiException {
+        ApiResponse<CommissionadvanceGetDocumenttypechecklistV1Response> localVarResp = commissionadvanceGetDocumenttypechecklistV1WithHttpInfo(pkiCommissionadvanceID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiCommissionadvanceID  (required)
+     * @return ApiResponse&lt;CommissionadvanceGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<CommissionadvanceGetDocumenttypechecklistV1Response> commissionadvanceGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiCommissionadvanceID) throws ApiException {
+        okhttp3.Call localVarCall = commissionadvanceGetDocumenttypechecklistV1ValidateBeforeCall(pkiCommissionadvanceID, null);
+        Type localVarReturnType = new TypeToken<CommissionadvanceGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiCommissionadvanceID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call commissionadvanceGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, final ApiCallback<CommissionadvanceGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = commissionadvanceGetDocumenttypechecklistV1ValidateBeforeCall(pkiCommissionadvanceID, _callback);
+        Type localVarReturnType = new TypeToken<CommissionadvanceGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for commissionadvanceImportIntoEDMV1
      * @param pkiCommissionadvanceID  (required)
      * @param commissionadvanceImportIntoEDMV1Request  (required)
@@ -1025,6 +1158,142 @@ public class ObjectCommissionadvanceApi {
 
         okhttp3.Call localVarCall = commissionadvanceImportIntoEDMV1ValidateBeforeCall(pkiCommissionadvanceID, commissionadvanceImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<CommissionadvanceImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for commissionadvanceSyncDocumenttypechecklistV1
+     * @param pkiCommissionadvanceID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call commissionadvanceSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/commissionadvance/{pkiCommissionadvanceID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiCommissionadvanceID" + "}", localVarApiClient.escapeString(pkiCommissionadvanceID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call commissionadvanceSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiCommissionadvanceID' is set
+        if (pkiCommissionadvanceID == null) {
+            throw new ApiException("Missing the required parameter 'pkiCommissionadvanceID' when calling commissionadvanceSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return commissionadvanceSyncDocumenttypechecklistV1Call(pkiCommissionadvanceID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiCommissionadvanceID  (required)
+     * @param body  (optional)
+     * @return CommissionadvanceSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public CommissionadvanceSyncDocumenttypechecklistV1Response commissionadvanceSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<CommissionadvanceSyncDocumenttypechecklistV1Response> localVarResp = commissionadvanceSyncDocumenttypechecklistV1WithHttpInfo(pkiCommissionadvanceID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiCommissionadvanceID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;CommissionadvanceSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<CommissionadvanceSyncDocumenttypechecklistV1Response> commissionadvanceSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = commissionadvanceSyncDocumenttypechecklistV1ValidateBeforeCall(pkiCommissionadvanceID, body, null);
+        Type localVarReturnType = new TypeToken<CommissionadvanceSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiCommissionadvanceID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call commissionadvanceSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiCommissionadvanceID, @javax.annotation.Nullable Object body, final ApiCallback<CommissionadvanceSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = commissionadvanceSyncDocumenttypechecklistV1ValidateBeforeCall(pkiCommissionadvanceID, body, _callback);
+        Type localVarReturnType = new TypeToken<CommissionadvanceSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

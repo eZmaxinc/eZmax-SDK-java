@@ -54,7 +54,7 @@ import eZmaxAPI.JSON;
 /**
  * A Ezmaxpartnerproductstagewebhook Object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzmaxpartnerproductstagewebhookResponse {
   public static final String SERIALIZED_NAME_PKI_EZMAXPARTNERPRODUCTSTAGEWEBHOOK_I_D = "pkiEzmaxpartnerproductstagewebhookID";

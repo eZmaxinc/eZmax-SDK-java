@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * A custom Inscriptionnotauthenticatedcondition object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class CustomInscriptionnotauthenticatedconditionRequest {
   public static final String SERIALIZED_NAME_PKI_INSCRIPTIONNOTAUTHENTICATEDCONDITION_I_D = "pkiInscriptionnotauthenticatedconditionID";

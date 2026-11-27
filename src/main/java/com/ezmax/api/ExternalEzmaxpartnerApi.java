@@ -146,8 +146,8 @@ public class ExternalEzmaxpartnerApi {
     }
 
     /**
-     * Subscribe to an Ezmaxparnerproductstage
-     * Subscribe to an Ezmaxparnerproductstage
+     * Subscribe to an Ezmaxpartnerproductstage
+     * Subscribe to an Ezmaxpartnerproductstage
      * @param ezmaxpartnerSubscribeV1Request  (required)
      * @return EzmaxpartnerSubscribeV1Response
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -166,8 +166,8 @@ public class ExternalEzmaxpartnerApi {
     }
 
     /**
-     * Subscribe to an Ezmaxparnerproductstage
-     * Subscribe to an Ezmaxparnerproductstage
+     * Subscribe to an Ezmaxpartnerproductstage
+     * Subscribe to an Ezmaxpartnerproductstage
      * @param ezmaxpartnerSubscribeV1Request  (required)
      * @return ApiResponse&lt;EzmaxpartnerSubscribeV1Response&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -187,8 +187,8 @@ public class ExternalEzmaxpartnerApi {
     }
 
     /**
-     * Subscribe to an Ezmaxparnerproductstage (asynchronously)
-     * Subscribe to an Ezmaxparnerproductstage
+     * Subscribe to an Ezmaxpartnerproductstage (asynchronously)
+     * Subscribe to an Ezmaxpartnerproductstage
      * @param ezmaxpartnerSubscribeV1Request  (required)
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call

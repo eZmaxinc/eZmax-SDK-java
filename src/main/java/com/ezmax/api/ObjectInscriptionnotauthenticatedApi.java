@@ -38,11 +38,13 @@ import com.ezmax.api.model.InscriptionnotauthenticatedGetCommunicationCountV1Res
 import com.ezmax.api.model.InscriptionnotauthenticatedGetCommunicationListV1Response;
 import com.ezmax.api.model.InscriptionnotauthenticatedGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.InscriptionnotauthenticatedGetCommunicationsendersV1Response;
+import com.ezmax.api.model.InscriptionnotauthenticatedGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.InscriptionnotauthenticatedGetInscriptionnotauthenticatedconditionsV1Response;
 import com.ezmax.api.model.InscriptionnotauthenticatedGetListV1Response;
 import com.ezmax.api.model.InscriptionnotauthenticatedGetObjectV2Response;
 import com.ezmax.api.model.InscriptionnotauthenticatedImportIntoEDMV1Request;
 import com.ezmax.api.model.InscriptionnotauthenticatedImportIntoEDMV1Response;
+import com.ezmax.api.model.InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response;
 
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -1027,6 +1029,137 @@ public class ObjectInscriptionnotauthenticatedApi {
         return localVarCall;
     }
     /**
+     * Build call for inscriptionnotauthenticatedGetDocumenttypechecklistV1
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call inscriptionnotauthenticatedGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/getDocumenttypechecklist"
+            .replace("{" + "pkiInscriptionnotauthenticatedID" + "}", localVarApiClient.escapeString(pkiInscriptionnotauthenticatedID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call inscriptionnotauthenticatedGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiInscriptionnotauthenticatedID' is set
+        if (pkiInscriptionnotauthenticatedID == null) {
+            throw new ApiException("Missing the required parameter 'pkiInscriptionnotauthenticatedID' when calling inscriptionnotauthenticatedGetDocumenttypechecklistV1(Async)");
+        }
+
+        return inscriptionnotauthenticatedGetDocumenttypechecklistV1Call(pkiInscriptionnotauthenticatedID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @return InscriptionnotauthenticatedGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public InscriptionnotauthenticatedGetDocumenttypechecklistV1Response inscriptionnotauthenticatedGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID) throws ApiException {
+        ApiResponse<InscriptionnotauthenticatedGetDocumenttypechecklistV1Response> localVarResp = inscriptionnotauthenticatedGetDocumenttypechecklistV1WithHttpInfo(pkiInscriptionnotauthenticatedID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @return ApiResponse&lt;InscriptionnotauthenticatedGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<InscriptionnotauthenticatedGetDocumenttypechecklistV1Response> inscriptionnotauthenticatedGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID) throws ApiException {
+        okhttp3.Call localVarCall = inscriptionnotauthenticatedGetDocumenttypechecklistV1ValidateBeforeCall(pkiInscriptionnotauthenticatedID, null);
+        Type localVarReturnType = new TypeToken<InscriptionnotauthenticatedGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call inscriptionnotauthenticatedGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, final ApiCallback<InscriptionnotauthenticatedGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = inscriptionnotauthenticatedGetDocumenttypechecklistV1ValidateBeforeCall(pkiInscriptionnotauthenticatedID, _callback);
+        Type localVarReturnType = new TypeToken<InscriptionnotauthenticatedGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for inscriptionnotauthenticatedGetInscriptionnotauthenticatedconditionsV1
      * @param pkiInscriptionnotauthenticatedID  (required)
      * @param _callback Callback for upload/download progress
@@ -1589,6 +1722,142 @@ public class ObjectInscriptionnotauthenticatedApi {
 
         okhttp3.Call localVarCall = inscriptionnotauthenticatedImportIntoEDMV1ValidateBeforeCall(pkiInscriptionnotauthenticatedID, inscriptionnotauthenticatedImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<InscriptionnotauthenticatedImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for inscriptionnotauthenticatedSyncDocumenttypechecklistV1
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call inscriptionnotauthenticatedSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiInscriptionnotauthenticatedID" + "}", localVarApiClient.escapeString(pkiInscriptionnotauthenticatedID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call inscriptionnotauthenticatedSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiInscriptionnotauthenticatedID' is set
+        if (pkiInscriptionnotauthenticatedID == null) {
+            throw new ApiException("Missing the required parameter 'pkiInscriptionnotauthenticatedID' when calling inscriptionnotauthenticatedSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return inscriptionnotauthenticatedSyncDocumenttypechecklistV1Call(pkiInscriptionnotauthenticatedID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @param body  (optional)
+     * @return InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response inscriptionnotauthenticatedSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response> localVarResp = inscriptionnotauthenticatedSyncDocumenttypechecklistV1WithHttpInfo(pkiInscriptionnotauthenticatedID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response> inscriptionnotauthenticatedSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = inscriptionnotauthenticatedSyncDocumenttypechecklistV1ValidateBeforeCall(pkiInscriptionnotauthenticatedID, body, null);
+        Type localVarReturnType = new TypeToken<InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiInscriptionnotauthenticatedID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call inscriptionnotauthenticatedSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiInscriptionnotauthenticatedID, @javax.annotation.Nullable Object body, final ApiCallback<InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = inscriptionnotauthenticatedSyncDocumenttypechecklistV1ValidateBeforeCall(pkiInscriptionnotauthenticatedID, body, _callback);
+        Type localVarReturnType = new TypeToken<InscriptionnotauthenticatedSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * An Inscriptionnotauthenticatedcondition Object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class InscriptionnotauthenticatedconditionResponse {
   public static final String SERIALIZED_NAME_PKI_INSCRIPTIONNOTAUTHENTICATEDCONDITION_I_D = "pkiInscriptionnotauthenticatedconditionID";
@@ -178,7 +178,7 @@ public class InscriptionnotauthenticatedconditionResponse {
   }
 
   /**
-   * Can access attachment when we clone a user
+   * Whether the user can access attachments when their session is cloned
    * @return bInscriptionnotauthenticatedconditionFilled
    */
   @javax.annotation.Nonnull

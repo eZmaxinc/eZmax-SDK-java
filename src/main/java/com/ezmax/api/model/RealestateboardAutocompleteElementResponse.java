@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * A Realestateboard AutocompleteElement Response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class RealestateboardAutocompleteElementResponse {
   public static final String SERIALIZED_NAME_PKI_REALESTATEBOARD_I_D = "pkiRealestateboardID";

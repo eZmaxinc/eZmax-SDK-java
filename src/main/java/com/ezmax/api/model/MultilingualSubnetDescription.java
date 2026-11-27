@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * The description of the Subnet
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class MultilingualSubnetDescription {
   public static final String SERIALIZED_NAME_S_SUBNET_DESCRIPTION1 = "sSubnetDescription1";

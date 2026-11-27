@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * The name1 of the Documenttype
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class MultilingualDocumenttypeName {
   public static final String SERIALIZED_NAME_S_DOCUMENTTYPE_NAME1 = "sDocumenttypeName1";
@@ -71,7 +71,7 @@ public class MultilingualDocumenttypeName {
   }
 
   /**
-   * The name1 of the Documenttype
+   * The name of the document type in French
    * @return sDocumenttypeName1
    */
   @javax.annotation.Nullable
@@ -90,7 +90,7 @@ public class MultilingualDocumenttypeName {
   }
 
   /**
-   * The name2 of the Documenttype
+   * The name of the document type in English
    * @return sDocumenttypeName2
    */
   @javax.annotation.Nullable

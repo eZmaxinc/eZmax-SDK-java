@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The ezcom of the Documenttype
+ * The ezcom document type category
  */
 @JsonAdapter(FieldEDocumenttypeEzcom.Adapter.class)
 public enum FieldEDocumenttypeEzcom {

@@ -49,7 +49,7 @@ import eZmaxAPI.JSON;
 /**
  * Payload for POST /1/object/ezsigntemplatepublic/createEzsignfolder
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class EzsigntemplatepublicCreateEzsignfolderV1ResponseMPayload {
   public static final String SERIALIZED_NAME_S_EZSIGNTEMPLATEPUBLIC_SIGNINGURL = "sEzsigntemplatepublicSigningurl";

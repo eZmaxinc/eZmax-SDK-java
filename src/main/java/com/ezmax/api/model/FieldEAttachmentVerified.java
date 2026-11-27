@@ -24,7 +24,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The verified of the Attachment
+ * The verification status of the Attachment
  */
 @JsonAdapter(FieldEAttachmentVerified.Adapter.class)
 public enum FieldEAttachmentVerified {

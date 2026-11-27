@@ -36,9 +36,11 @@ import com.ezmax.api.model.InvoiceGetCommunicationCountV1Response;
 import com.ezmax.api.model.InvoiceGetCommunicationListV1Response;
 import com.ezmax.api.model.InvoiceGetCommunicationrecipientsV1Response;
 import com.ezmax.api.model.InvoiceGetCommunicationsendersV1Response;
+import com.ezmax.api.model.InvoiceGetDocumenttypechecklistV1Response;
 import com.ezmax.api.model.InvoiceGetListV1Response;
 import com.ezmax.api.model.InvoiceImportIntoEDMV1Request;
 import com.ezmax.api.model.InvoiceImportIntoEDMV1Response;
+import com.ezmax.api.model.InvoiceSyncDocumenttypechecklistV1Response;
 
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -890,6 +892,137 @@ public class ObjectInvoiceApi {
         return localVarCall;
     }
     /**
+     * Build call for invoiceGetDocumenttypechecklistV1
+     * @param pkiInvoiceID  (required)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call invoiceGetDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiInvoiceID, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = null;
+
+        // create path and map variables
+        String localVarPath = "/1/object/invoice/{pkiInvoiceID}/getDocumenttypechecklist"
+            .replace("{" + "pkiInvoiceID" + "}", localVarApiClient.escapeString(pkiInvoiceID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call invoiceGetDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiInvoiceID, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiInvoiceID' is set
+        if (pkiInvoiceID == null) {
+            throw new ApiException("Missing the required parameter 'pkiInvoiceID' when calling invoiceGetDocumenttypechecklistV1(Async)");
+        }
+
+        return invoiceGetDocumenttypechecklistV1Call(pkiInvoiceID, _callback);
+
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiInvoiceID  (required)
+     * @return InvoiceGetDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public InvoiceGetDocumenttypechecklistV1Response invoiceGetDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiInvoiceID) throws ApiException {
+        ApiResponse<InvoiceGetDocumenttypechecklistV1Response> localVarResp = invoiceGetDocumenttypechecklistV1WithHttpInfo(pkiInvoiceID);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Retrieve Document type checklist
+     * 
+     * @param pkiInvoiceID  (required)
+     * @return ApiResponse&lt;InvoiceGetDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<InvoiceGetDocumenttypechecklistV1Response> invoiceGetDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiInvoiceID) throws ApiException {
+        okhttp3.Call localVarCall = invoiceGetDocumenttypechecklistV1ValidateBeforeCall(pkiInvoiceID, null);
+        Type localVarReturnType = new TypeToken<InvoiceGetDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Retrieve Document type checklist (asynchronously)
+     * 
+     * @param pkiInvoiceID  (required)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call invoiceGetDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiInvoiceID, final ApiCallback<InvoiceGetDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = invoiceGetDocumenttypechecklistV1ValidateBeforeCall(pkiInvoiceID, _callback);
+        Type localVarReturnType = new TypeToken<InvoiceGetDocumenttypechecklistV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
      * Build call for invoiceGetListV1
      * @param eOrderBy Specify how you want the results to be sorted (optional)
      * @param iRowMax  (optional)
@@ -1190,6 +1323,142 @@ public class ObjectInvoiceApi {
 
         okhttp3.Call localVarCall = invoiceImportIntoEDMV1ValidateBeforeCall(pkiInvoiceID, invoiceImportIntoEDMV1Request, _callback);
         Type localVarReturnType = new TypeToken<InvoiceImportIntoEDMV1Response>(){}.getType();
+        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+        return localVarCall;
+    }
+    /**
+     * Build call for invoiceSyncDocumenttypechecklistV1
+     * @param pkiInvoiceID  (required)
+     * @param body  (optional)
+     * @param _callback Callback for upload/download progress
+     * @return Call to execute
+     * @throws ApiException If fail to serialize the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call invoiceSyncDocumenttypechecklistV1Call(@javax.annotation.Nonnull Integer pkiInvoiceID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        String basePath = null;
+        // Operation Servers
+        String[] localBasePaths = new String[] {  };
+
+        // Determine Base Path to Use
+        if (localCustomBaseUrl != null){
+            basePath = localCustomBaseUrl;
+        } else if ( localBasePaths.length > 0 ) {
+            basePath = localBasePaths[localHostIndex];
+        } else {
+            basePath = null;
+        }
+
+        Object localVarPostBody = body;
+
+        // create path and map variables
+        String localVarPath = "/1/object/invoice/{pkiInvoiceID}/syncDocumenttypechecklist"
+            .replace("{" + "pkiInvoiceID" + "}", localVarApiClient.escapeString(pkiInvoiceID.toString()));
+
+        List<Pair> localVarQueryParams = new ArrayList<Pair>();
+        List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+        Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+        Map<String, String> localVarCookieParams = new HashMap<String, String>();
+        Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        final String[] localVarAccepts = {
+            "application/json"
+        };
+        final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+        if (localVarAccept != null) {
+            localVarHeaderParams.put("Accept", localVarAccept);
+        }
+
+        final String[] localVarContentTypes = {
+            "application/json"
+        };
+        final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+        if (localVarContentType != null) {
+            localVarHeaderParams.put("Content-Type", localVarContentType);
+        }
+
+        String[] localVarAuthNames = new String[] { "Authorization" };
+        return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call invoiceSyncDocumenttypechecklistV1ValidateBeforeCall(@javax.annotation.Nonnull Integer pkiInvoiceID, @javax.annotation.Nullable Object body, final ApiCallback _callback) throws ApiException {
+        // verify the required parameter 'pkiInvoiceID' is set
+        if (pkiInvoiceID == null) {
+            throw new ApiException("Missing the required parameter 'pkiInvoiceID' when calling invoiceSyncDocumenttypechecklistV1(Async)");
+        }
+
+        return invoiceSyncDocumenttypechecklistV1Call(pkiInvoiceID, body, _callback);
+
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiInvoiceID  (required)
+     * @param body  (optional)
+     * @return InvoiceSyncDocumenttypechecklistV1Response
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public InvoiceSyncDocumenttypechecklistV1Response invoiceSyncDocumenttypechecklistV1(@javax.annotation.Nonnull Integer pkiInvoiceID, @javax.annotation.Nullable Object body) throws ApiException {
+        ApiResponse<InvoiceSyncDocumenttypechecklistV1Response> localVarResp = invoiceSyncDocumenttypechecklistV1WithHttpInfo(pkiInvoiceID, body);
+        return localVarResp.getData();
+    }
+
+    /**
+     * Synchronize Document type checklist
+     * 
+     * @param pkiInvoiceID  (required)
+     * @param body  (optional)
+     * @return ApiResponse&lt;InvoiceSyncDocumenttypechecklistV1Response&gt;
+     * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public ApiResponse<InvoiceSyncDocumenttypechecklistV1Response> invoiceSyncDocumenttypechecklistV1WithHttpInfo(@javax.annotation.Nonnull Integer pkiInvoiceID, @javax.annotation.Nullable Object body) throws ApiException {
+        okhttp3.Call localVarCall = invoiceSyncDocumenttypechecklistV1ValidateBeforeCall(pkiInvoiceID, body, null);
+        Type localVarReturnType = new TypeToken<InvoiceSyncDocumenttypechecklistV1Response>(){}.getType();
+        return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    /**
+     * Synchronize Document type checklist (asynchronously)
+     * 
+     * @param pkiInvoiceID  (required)
+     * @param body  (optional)
+     * @param _callback The callback to be executed when the API call finishes
+     * @return The request call
+     * @throws ApiException If fail to process the API call, e.g. serializing the request body object
+     * @http.response.details
+     <table border="1">
+       <caption>Response Details</caption>
+        <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+        <tr><td> 200 </td><td> Successful response </td><td>  -  </td></tr>
+        <tr><td> 404 </td><td> The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body. </td><td>  -  </td></tr>
+     </table>
+     */
+    public okhttp3.Call invoiceSyncDocumenttypechecklistV1Async(@javax.annotation.Nonnull Integer pkiInvoiceID, @javax.annotation.Nullable Object body, final ApiCallback<InvoiceSyncDocumenttypechecklistV1Response> _callback) throws ApiException {
+
+        okhttp3.Call localVarCall = invoiceSyncDocumenttypechecklistV1ValidateBeforeCall(pkiInvoiceID, body, _callback);
+        Type localVarReturnType = new TypeToken<InvoiceSyncDocumenttypechecklistV1Response>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }

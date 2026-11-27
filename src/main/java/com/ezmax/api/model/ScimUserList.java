@@ -52,7 +52,7 @@ import eZmaxAPI.JSON;
 /**
  * ScimUserList
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class ScimUserList {
   public static final String SERIALIZED_NAME_TOTAL_RESULTS = "totalResults";

@@ -20,9 +20,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.List;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -49,43 +47,35 @@ import java.util.Set;
 import eZmaxAPI.JSON;
 
 /**
- * Payload for POST /1/object/discussion
+ * Payload for POST /1/object/discussion/improveMessage
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.27.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.28.0")
 
 public class DiscussionImproveMessageV1ResponseMPayload {
-  public static final String SERIALIZED_NAME_A_PKI_DISCUSSION_I_D = "a_pkiDiscussionID";
-  @SerializedName(SERIALIZED_NAME_A_PKI_DISCUSSION_I_D)
+  public static final String SERIALIZED_NAME_T_DISCUSSION_MESSAGE = "tDiscussionMessage";
+  @SerializedName(SERIALIZED_NAME_T_DISCUSSION_MESSAGE)
   @javax.annotation.Nonnull
-  private List<Integer> aPkiDiscussionID = new ArrayList<>();
+  private String tDiscussionMessage;
 
   public DiscussionImproveMessageV1ResponseMPayload() {
   }
 
-  public DiscussionImproveMessageV1ResponseMPayload aPkiDiscussionID(@javax.annotation.Nonnull List<Integer> aPkiDiscussionID) {
-    this.aPkiDiscussionID = aPkiDiscussionID;
-    return this;
-  }
-
-  public DiscussionImproveMessageV1ResponseMPayload addAPkiDiscussionIDItem(Integer aPkiDiscussionIDItem) {
-    if (this.aPkiDiscussionID == null) {
-      this.aPkiDiscussionID = new ArrayList<>();
-    }
-    this.aPkiDiscussionID.add(aPkiDiscussionIDItem);
+  public DiscussionImproveMessageV1ResponseMPayload tDiscussionMessage(@javax.annotation.Nonnull String tDiscussionMessage) {
+    this.tDiscussionMessage = tDiscussionMessage;
     return this;
   }
 
   /**
-   * An array of unique IDs representing the object that were requested to be created.  They are returned in the same order as the array containing the objects to be created that was sent in the request.
-   * @return aPkiDiscussionID
+   * The Message of the Discussion
+   * @return tDiscussionMessage
    */
   @javax.annotation.Nonnull
-  public List<Integer> getaPkiDiscussionID() {
-    return aPkiDiscussionID;
+  public String gettDiscussionMessage() {
+    return tDiscussionMessage;
   }
 
-  public void setaPkiDiscussionID(@javax.annotation.Nonnull List<Integer> aPkiDiscussionID) {
-    this.aPkiDiscussionID = aPkiDiscussionID;
+  public void settDiscussionMessage(@javax.annotation.Nonnull String tDiscussionMessage) {
+    this.tDiscussionMessage = tDiscussionMessage;
   }
 
 
@@ -99,19 +89,19 @@ public class DiscussionImproveMessageV1ResponseMPayload {
       return false;
     }
     DiscussionImproveMessageV1ResponseMPayload discussionImproveMessageV1ResponseMPayload = (DiscussionImproveMessageV1ResponseMPayload) o;
-    return Objects.equals(this.aPkiDiscussionID, discussionImproveMessageV1ResponseMPayload.aPkiDiscussionID);
+    return Objects.equals(this.tDiscussionMessage, discussionImproveMessageV1ResponseMPayload.tDiscussionMessage);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(aPkiDiscussionID);
+    return Objects.hash(tDiscussionMessage);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class DiscussionImproveMessageV1ResponseMPayload {\n");
-    sb.append("    aPkiDiscussionID: ").append(toIndentedString(aPkiDiscussionID)).append("\n");
+    sb.append("    tDiscussionMessage: ").append(toIndentedString(tDiscussionMessage)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -130,10 +120,10 @@ public class DiscussionImproveMessageV1ResponseMPayload {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("a_pkiDiscussionID"));
+    openapiFields = new HashSet<String>(Arrays.asList("tDiscussionMessage"));
 
     // a set of required properties/fields (JSON key names)
-    openapiRequiredFields = new HashSet<String>(Arrays.asList("a_pkiDiscussionID"));
+    openapiRequiredFields = new HashSet<String>(Arrays.asList("tDiscussionMessage"));
   }
 
   /**
@@ -164,11 +154,8 @@ public class DiscussionImproveMessageV1ResponseMPayload {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // ensure the required json array is present
-      if (jsonObj.get("a_pkiDiscussionID") == null) {
-        throw new IllegalArgumentException("Expected the field `linkedContent` to be an array in the JSON string but got `null`");
-      } else if (!jsonObj.get("a_pkiDiscussionID").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `a_pkiDiscussionID` to be an array in the JSON string but got `%s`", jsonObj.get("a_pkiDiscussionID").toString()));
+      if (!jsonObj.get("tDiscussionMessage").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `tDiscussionMessage` to be a primitive type in the JSON string but got `%s`", jsonObj.get("tDiscussionMessage").toString()));
       }
   }
 
