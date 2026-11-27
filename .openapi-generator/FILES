@@ -584,9 +584,6 @@ docs/DiscussionmessageRequestCompound.md
 docs/DiscussionmessageRequestPatch.md
 docs/DiscussionmessageResponse.md
 docs/DiscussionmessageResponseCompound.md
-docs/DocumenttypechecklistPatchObjectV1Request.md
-docs/DocumenttypechecklistPatchObjectV1Response.md
-docs/DocumenttypechecklistRequestPatch.md
 docs/DomainAutocompleteElementResponse.md
 docs/DomainCreateObjectV1Request.md
 docs/DomainCreateObjectV1Response.md
@@ -1606,7 +1603,6 @@ docs/FieldECustomerType.md
 docs/FieldEDisclosureInteresttype.md
 docs/FieldEDiscussionRobot.md
 docs/FieldEDiscussionmessageStatus.md
-docs/FieldEDocumenttypechecklistStatus.md
 docs/FieldEErrorCode.md
 docs/FieldEEzdoctemplatedocumentPrivacylevel.md
 docs/FieldEEzmaxinvoicingPaymenttype.md
@@ -1998,7 +1994,6 @@ docs/ObjectDisclosureApi.md
 docs/ObjectDiscussionApi.md
 docs/ObjectDiscussionmembershipApi.md
 docs/ObjectDiscussionmessageApi.md
-docs/ObjectDocumenttypechecklistApi.md
 docs/ObjectDomainApi.md
 docs/ObjectElectronicfundstransferApi.md
 docs/ObjectElectronicfundstransfertransactionApi.md
@@ -2691,7 +2686,6 @@ src/main/java/com/ezmax/api/ObjectDisclosureApi.java
 src/main/java/com/ezmax/api/ObjectDiscussionApi.java
 src/main/java/com/ezmax/api/ObjectDiscussionmembershipApi.java
 src/main/java/com/ezmax/api/ObjectDiscussionmessageApi.java
-src/main/java/com/ezmax/api/ObjectDocumenttypechecklistApi.java
 src/main/java/com/ezmax/api/ObjectDomainApi.java
 src/main/java/com/ezmax/api/ObjectElectronicfundstransferApi.java
 src/main/java/com/ezmax/api/ObjectElectronicfundstransfertransactionApi.java
@@ -3386,9 +3380,6 @@ src/main/java/com/ezmax/api/model/DiscussionmessageRequestCompound.java
 src/main/java/com/ezmax/api/model/DiscussionmessageRequestPatch.java
 src/main/java/com/ezmax/api/model/DiscussionmessageResponse.java
 src/main/java/com/ezmax/api/model/DiscussionmessageResponseCompound.java
-src/main/java/com/ezmax/api/model/DocumenttypechecklistPatchObjectV1Request.java
-src/main/java/com/ezmax/api/model/DocumenttypechecklistPatchObjectV1Response.java
-src/main/java/com/ezmax/api/model/DocumenttypechecklistRequestPatch.java
 src/main/java/com/ezmax/api/model/DomainAutocompleteElementResponse.java
 src/main/java/com/ezmax/api/model/DomainCreateObjectV1Request.java
 src/main/java/com/ezmax/api/model/DomainCreateObjectV1Response.java
@@ -4407,7 +4398,6 @@ src/main/java/com/ezmax/api/model/FieldECustomerType.java
 src/main/java/com/ezmax/api/model/FieldEDisclosureInteresttype.java
 src/main/java/com/ezmax/api/model/FieldEDiscussionRobot.java
 src/main/java/com/ezmax/api/model/FieldEDiscussionmessageStatus.java
-src/main/java/com/ezmax/api/model/FieldEDocumenttypechecklistStatus.java
 src/main/java/com/ezmax/api/model/FieldEErrorCode.java
 src/main/java/com/ezmax/api/model/FieldEEzdoctemplatedocumentPrivacylevel.java
 src/main/java/com/ezmax/api/model/FieldEEzmaxinvoicingPaymenttype.java
