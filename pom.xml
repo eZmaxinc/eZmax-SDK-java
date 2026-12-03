@@ -5,7 +5,7 @@
     <artifactId>eZmax-SDK-java</artifactId>
     <packaging>jar</packaging>
     <name>eZmax-SDK-java</name>
-    <version>1.3.4</version>
+    <version>1.3.5</version>
     <url>https://github.com/eZmaxinc/eZmax-SDK-java</url>
     <description>Ezmax API Java</description>
     <scm>

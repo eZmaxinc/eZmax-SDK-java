@@ -1692,6 +1692,7 @@ docs/FieldEEzsigntemplatesignatureType.md
 docs/FieldEEzsigntemplatesignaturepaymentdetailTaxable.md
 docs/FieldEEzsigntemplatesignerMapping.md
 docs/FieldEEzsigntemplatesignerRole.md
+docs/FieldEGlaccountContainertype.md
 docs/FieldEInscriptionRemunerationinscriptorsellertype.md
 docs/FieldEInscriptionRemunerationreferencetype.md
 docs/FieldEInscriptionRemunerationtotaltype.md
@@ -4487,6 +4488,7 @@ src/main/java/com/ezmax/api/model/FieldEEzsigntemplatesignatureType.java
 src/main/java/com/ezmax/api/model/FieldEEzsigntemplatesignaturepaymentdetailTaxable.java
 src/main/java/com/ezmax/api/model/FieldEEzsigntemplatesignerMapping.java
 src/main/java/com/ezmax/api/model/FieldEEzsigntemplatesignerRole.java
+src/main/java/com/ezmax/api/model/FieldEGlaccountContainertype.java
 src/main/java/com/ezmax/api/model/FieldEInscriptionRemunerationinscriptorsellertype.java
 src/main/java/com/ezmax/api/model/FieldEInscriptionRemunerationreferencetype.java
 src/main/java/com/ezmax/api/model/FieldEInscriptionRemunerationtotaltype.java

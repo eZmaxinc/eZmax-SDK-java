@@ -1,7 +1,7 @@
 # eZmax-SDK-java
 
 eZmax API Definition (Full)
-- API version: 1.3.4
+- API version: 1.3.5
   - Generator version: 7.28.0
 
 This API expose all the functionnalities for the eZmax and eZsign applications.
@@ -41,7 +41,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.ezmax</groupId>
   <artifactId>eZmax-SDK-java</artifactId>
-  <version>1.3.4</version>
+  <version>1.3.5</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -57,7 +57,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.ezmax:eZmax-SDK-java:1.3.4"
+     implementation "com.ezmax:eZmax-SDK-java:1.3.5"
   }
 ```
 
@@ -71,7 +71,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/eZmax-SDK-java-1.3.4.jar`
+* `target/eZmax-SDK-java-1.3.5.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
@@ -2567,6 +2567,7 @@ Class | Method | HTTP request | Description
  - [FieldEEzsigntemplatesignaturepaymentdetailTaxable](docs/FieldEEzsigntemplatesignaturepaymentdetailTaxable.md)
  - [FieldEEzsigntemplatesignerMapping](docs/FieldEEzsigntemplatesignerMapping.md)
  - [FieldEEzsigntemplatesignerRole](docs/FieldEEzsigntemplatesignerRole.md)
+ - [FieldEGlaccountContainertype](docs/FieldEGlaccountContainertype.md)
  - [FieldEInscriptionRemunerationinscriptorsellertype](docs/FieldEInscriptionRemunerationinscriptorsellertype.md)
  - [FieldEInscriptionRemunerationreferencetype](docs/FieldEInscriptionRemunerationreferencetype.md)
  - [FieldEInscriptionRemunerationtotaltype](docs/FieldEInscriptionRemunerationtotaltype.md)
